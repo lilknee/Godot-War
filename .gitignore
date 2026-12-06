@@ -23,3 +23,13 @@ mono_crash.*.json
 *.exe
 # Uncomment if your project does not version PCK files as runtime dependencies.
 # *.pck
+
+# 体积过大：资源目录不进入代码仓库（约 5.6GB，仅保留在本地）
+/Assets/
+
+# Unity 切片自动生成的目录
+UnityPort/Library/
+UnityPort/Temp/
+UnityPort/Logs/
+UnityPort/obj/
+UnityPort/UserSettings/

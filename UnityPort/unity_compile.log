@@ -1,0 +1,501 @@
+[Licensing::Module] Trying to connect to existing licensing client channel...
+[Licensing::IpcConnector] Successfully connected to the License Client on channel: "LicenseClient-Administrator" at "2026-12-06T12:37:21.3113058Z"
+[Licensing::Client] Error: Code 1 while verifying Licensing Client signature (process Id: 23300, path: "E:/unity/Unity Hub/UnityLicensingClient_V1/Unity.Licensing.Client.exe")
+[Licensing::Module] Error: LicensingClient has failed validation; ignoring
+[Licensing::Client] Handshaking with LicensingClient:
+  Version:                 1.16.1+e780b2e
+  Session Id:              6973a2d39cdc41db986f794a556e59b1
+  Correlation Id:          59427316c071a0433f3ff0fa7823108c
+  External correlation Id: 2995859377852158631
+  Machine Id:              C7gEWl8lmr/7XMqcgp9hhh864kU=
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-Administrator" (connect: 0.00s, validation: 0.22s, handshake: 0.03s)
+[Licensing::IpcConnector] Successfully connected to the License Notification on channel: "LicenseClient-Administrator-notifications" at "2026-12-06T12:37:21.5576928Z"
+[Licensing::Module] Error: Access token is unavailable; failed to update
+[Licensing::Client] Successfully updated license
+Built from '2022.3/china_unity/release' branch; Version is '2022.3.9f1c1 (2ad9a3c9b3f3) revision 2808227'; Using compiler version '192829333'; Build Type 'Release'
+OS: 'Windows 11  (10.0.26300) 64bit Professional' Language: 'zh' Physical Memory: 16197 MB
+[Licensing::Client] Successfully resolved entitlements
+[Licensing::Module] Serial number assigned to: "F4-4FGD-9EA4-7SJH-A9QE-XXXX"
+BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1, IsPro: 0
+
+COMMAND LINE ARGUMENTS:
+E:\unity\2022.3.9f1c1\Editor\Unity.exe
+-batchmode
+-quit
+-nographics
+-projectPath
+D:\Projects\Godot-War\UnityPort
+-logFile
+D:\Projects\Godot-War\UnityPort\unity_compile.log
+Successfully changed project path to: D:\Projects\Godot-War\UnityPort
+D:/Projects/Godot-War/UnityPort
+[UnityMemory] Configuration Parameters - Can be set up in boot.config
+    "memorysetup-bucket-allocator-granularity=16"
+    "memorysetup-bucket-allocator-bucket-count=8"
+    "memorysetup-bucket-allocator-block-size=33554432"
+    "memorysetup-bucket-allocator-block-count=8"
+    "memorysetup-main-allocator-block-size=16777216"
+    "memorysetup-thread-allocator-block-size=16777216"
+    "memorysetup-gfx-main-allocator-block-size=16777216"
+    "memorysetup-gfx-thread-allocator-block-size=16777216"
+    "memorysetup-cache-allocator-block-size=4194304"
+    "memorysetup-typetree-allocator-block-size=2097152"
+    "memorysetup-profiler-bucket-allocator-granularity=16"
+    "memorysetup-profiler-bucket-allocator-bucket-count=8"
+    "memorysetup-profiler-bucket-allocator-block-size=33554432"
+    "memorysetup-profiler-bucket-allocator-block-count=8"
+    "memorysetup-profiler-allocator-block-size=16777216"
+    "memorysetup-profiler-editor-allocator-block-size=1048576"
+    "memorysetup-temp-allocator-size-main=16777216"
+    "memorysetup-job-temp-allocator-block-size=2097152"
+    "memorysetup-job-temp-allocator-block-size-background=1048576"
+    "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
+    "memorysetup-allocator-temp-initial-block-size-main=262144"
+    "memorysetup-allocator-temp-initial-block-size-worker=262144"
+    "memorysetup-temp-allocator-size-background-worker=32768"
+    "memorysetup-temp-allocator-size-job-worker=262144"
+    "memorysetup-temp-allocator-size-preload-manager=33554432"
+    "memorysetup-temp-allocator-size-nav-mesh-worker=65536"
+    "memorysetup-temp-allocator-size-audio-worker=65536"
+    "memorysetup-temp-allocator-size-cloud-worker=32768"
+    "memorysetup-temp-allocator-size-gi-baking-worker=262144"
+    "memorysetup-temp-allocator-size-gfx=262144"
+Player connection [21788] Host "[IP] 192.168.0.197 [Port] 55496 [Flags] 2 [Guid] 3602589814 [EditorId] 3602589814 [Version] 1048832 [Id] WindowsEditor(7,CHINAMI-R3DIQVF) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined multi-casting on [225.0.0.222:54997]...
+
+Player connection [21788] Host "[IP] 192.168.0.197 [Port] 55496 [Flags] 2 [Guid] 3602589814 [EditorId] 3602589814 [Version] 1048832 [Id] WindowsEditor(7,CHINAMI-R3DIQVF) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" joined alternative multi-casting on [225.0.0.222:34997]...
+
+[Physics::Module] Initialized MultithreadedJobDispatcher with 15 workers.
+[Package Manager] UpmClient::Connect -- Connected to IPC stream "Upm-4308" after 0.2 seconds.
+Rebuilding Library because the asset database could not be found!
+[Licensing::Client] Successfully resolved entitlements
+[Package Manager] Done resolving packages in 0.37 seconds
+[Licensing::Client] Successfully resolved entitlement details
+[Package Manager] Lock file was modified
+[Package Manager] Registered 32 packages:
+  Built-in packages:
+    com.unity.modules.ai@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.ai@1.0.0)
+    com.unity.modules.androidjni@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.androidjni@1.0.0)
+    com.unity.modules.animation@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.animation@1.0.0)
+    com.unity.modules.assetbundle@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.assetbundle@1.0.0)
+    com.unity.modules.audio@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.audio@1.0.0)
+    com.unity.modules.cloth@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.cloth@1.0.0)
+    com.unity.modules.director@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.director@1.0.0)
+    com.unity.modules.imageconversion@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.imageconversion@1.0.0)
+    com.unity.modules.imgui@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.imgui@1.0.0)
+    com.unity.modules.jsonserialize@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.jsonserialize@1.0.0)
+    com.unity.modules.particlesystem@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.particlesystem@1.0.0)
+    com.unity.modules.physics@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.physics@1.0.0)
+    com.unity.modules.physics2d@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.physics2d@1.0.0)
+    com.unity.modules.screencapture@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.screencapture@1.0.0)
+    com.unity.modules.terrain@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.terrain@1.0.0)
+    com.unity.modules.terrainphysics@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.terrainphysics@1.0.0)
+    com.unity.modules.tilemap@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.tilemap@1.0.0)
+    com.unity.modules.ui@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.ui@1.0.0)
+    com.unity.modules.uielements@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.uielements@1.0.0)
+    com.unity.modules.umbra@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.umbra@1.0.0)
+    com.unity.modules.unityanalytics@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.unityanalytics@1.0.0)
+    com.unity.modules.unitywebrequest@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.unitywebrequest@1.0.0)
+    com.unity.modules.unitywebrequestassetbundle@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.unitywebrequestassetbundle@1.0.0)
+    com.unity.modules.unitywebrequestaudio@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.unitywebrequestaudio@1.0.0)
+    com.unity.modules.unitywebrequesttexture@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.unitywebrequesttexture@1.0.0)
+    com.unity.modules.unitywebrequestwww@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.unitywebrequestwww@1.0.0)
+    com.unity.modules.vehicles@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.vehicles@1.0.0)
+    com.unity.modules.video@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.video@1.0.0)
+    com.unity.modules.vr@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.vr@1.0.0)
+    com.unity.modules.wind@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.wind@1.0.0)
+    com.unity.modules.xr@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.xr@1.0.0)
+    com.unity.modules.subsystems@1.0.0 (location: D:\Projects\Godot-War\UnityPort\Library\PackageCache\com.unity.modules.subsystems@1.0.0)
+[Subsystems] No new subsystems found in resolved package list.
+Package Manager log level set to [2]
+[Package Manager] Done registering packages in 0.16 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Initialize engine version: 2022.3.9f1c1 (2ad9a3c9b3f3)
+[Subsystems] Discovering subsystems at path E:/unity/2022.3.9f1c1/Editor/Data/Resources/UnitySubsystems
+[Subsystems] Discovering subsystems at path D:/Projects/Godot-War/UnityPort/Assets
+Forcing GfxDevice: Null
+GfxDevice: creating device client; threaded=0; jobified=0
+NullGfxDevice:
+    Version:  NULL 1.0 [1.0]
+    Renderer: Null Device
+    Vendor:   Unity Technologies
+[Licensing::Client] Successfully resolved entitlements
+Initialize mono
+Mono path[0] = 'E:/unity/2022.3.9f1c1/Editor/Data/Managed'
+Mono path[1] = 'E:/unity/2022.3.9f1c1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
+Mono config path = 'E:/unity/2022.3.9f1c1/Editor/Data/MonoBleedingEdge/etc'
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56308
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+Using cacheserver namespaces - metadata:defaultmetadata, artifacts:defaultartifacts
+ImportWorker Server TCP listen port: 0
+Begin MonoManager ReloadAssembly
+Registering precompiled unity dll's ...
+Register platform support module: E:/unity/2022.3.9f1c1/Editor/Data/PlaybackEngines/WebGLSupport/UnityEditor.WebGL.Extensions.dll
+Register platform support module: E:/unity/2022.3.9f1c1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
+Registered in 0.032117 seconds.
+- Loaded All Assemblies, in  1.118 seconds
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.296 seconds
+Domain Reload Profiling: 1412ms
+	BeginReloadAssembly (568ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (0ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (122ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (149ms)
+	LoadAllAssembliesAndSetupDomain (270ms)
+		LoadAssemblies (565ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (268ms)
+			TypeCache.Refresh (263ms)
+				TypeCache.ScanAssembly (222ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (5ms)
+	FinalizeReload (297ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (246ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (33ms)
+			SetLoadedEditorAssemblies (13ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (2ms)
+			ProcessInitializeOnLoadAttributes (150ms)
+			ProcessInitializeOnLoadMethodAttributes (48ms)
+			AfterProcessingInitializeOnLoad (0ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (0ms)
+[Licensing::Client] Successfully resolved entitlements
+[Licensing::Client] Successfully resolved entitlements
+Application.AssetDatabase Initial Refresh Start
+[ScriptCompilation] Requested script compilation because: Assetdatabase observed changes in script compilation related files
+Starting: E:\unity\2022.3.9f1c1\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --profile="Library/Bee/backend1.traceevents" ScriptAssemblies
+WorkingDir: D:/Projects/Godot-War/UnityPort
+ExitCode: 4 Duration: 0s57ms
+[             ] Require frontend run.  Library/Bee/1900b0aE.dag couldn't be loaded
+DisplayProgressbar: Compiling Scripts
+Starting: E:\unity\2022.3.9f1c1\Editor\Data\Tools\netcorerun\netcorerun.exe "E:\unity\2022.3.9f1c1\Editor\Data\Tools\BuildPipeline\ScriptCompilationBuildProgram.exe" "Library/Bee/1900b0aE.dag.json" "Library/Bee/1900b0aE-inputdata.json" "Library\Bee\buildprogram0.traceevents"
+WorkingDir: D:/Projects/Godot-War/UnityPort
+ExitCode: 0 Duration: 0s734ms
+Starting: E:\unity\2022.3.9f1c1\Editor\Data\bee_backend.exe --dont-print-to-structured-log --ipc --defer-dag-verification --dagfile="Library/Bee/1900b0aE.dag" --continue-on-failure --dagfilejson="Library\Bee\1900b0aE.dag.json" --profile="Library/Bee/backend2.traceevents" ScriptAssemblies
+WorkingDir: D:/Projects/Godot-War/UnityPort
+ExitCode: 0 Duration: 6s361ms
+Finished compiling graph: 95 nodes, 276 flattened edges (272 ToBuild, 2 ToUse), maximum node priority 14
+[ 1/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.dll_F4F720B4B2B4C639.mvfrm
+[ 2/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.DiagnosticsModule.dll_3C9A59C7F47AA4F3.mvfrm
+[ 3/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestWWWModule.dll_C04B03F803BD26EF.mvfrm
+[ 4/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAudioModule.dll_04B946BA3FF8D21E.mvfrm
+[ 5/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VehiclesModule.dll_2C47D8D49906433F.mvfrm
+[ 6/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsCommonModule.dll_27FBB01FD376A5E4.mvfrm
+[ 7/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestTextureModule.dll_CAE165B29985F7B3.mvfrm
+[ 8/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.WindModule.dll_56A711D3A4ED6A30.mvfrm
+[ 9/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestAssetBundleModule.dll_4B3303392FD6F0DA.mvfrm
+[10/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VFXModule.dll_75D64B884B413694.mvfrm
+[11/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.DeviceSimulatorModule.dll_FB456307344D73E5.mvfrm
+[12/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VRModule.dll_30991EAADF28DE94.mvfrm
+[13/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VideoModule.dll_FE3E3B7E438EB5A7.mvfrm
+[14/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.XRModule.dll_6357E1AF68632BF2.mvfrm
+[15/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.VirtualTexturingModule.dll_A90FBF002B5AB3A5.mvfrm
+[16/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityWebRequestModule.dll_7E832AD33121D3DC.mvfrm
+[17/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityTestProtocolModule.dll_3F11511AC55B81EB.mvfrm
+[18/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityAnalyticsModule.dll_4CD7058B6941FF49.mvfrm
+[19/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UIModule.dll_DDC6F8253D6E591C.mvfrm
+[20/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UmbraModule.dll_5409632C0E234575.mvfrm
+[21/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityCurlModule.dll_D6CB3CF94C74EEFD.mvfrm
+[22/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TilemapModule.dll_3120FBF32169A30A.mvfrm
+[23/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TLSModule.dll_F4F7B31974D3CD27.mvfrm
+[24/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreFontEngineModule.dll_ADA0882A8479B165.mvfrm
+[25/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextCoreTextEngineModule.dll_F588BE9C13FD6A83.mvfrm
+[26/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UnityConnectModule.dll_7A9718EE25027DFD.mvfrm
+[27/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TerrainPhysicsModule.dll_2DB23D94D65DA7DA.mvfrm
+[28/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TextRenderingModule.dll_3B585381791675CB.mvfrm
+[29/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SubsystemsModule.dll_2BBB8ABA99B83FAC.mvfrm
+[30/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.TerrainModule.dll_9224947209ACC201.mvfrm
+[31/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.UIElementsModule.dll_2FF9EC229CE47BA3.mvfrm
+[32/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.CoreModule.dll_BD3763586BB1809C.mvfrm
+[33/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SubstanceModule.dll_34EE9D61773BB25C.mvfrm
+[34/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteMaskModule.dll_C10E2458CB705799.mvfrm
+[35/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.StreamingModule.dll_584389182BE8B44E.mvfrm
+[36/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ProfilerModule.dll_E6CB188BB835FAB1.mvfrm
+[37/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SpriteShapeModule.dll_24F43B21655A8E48.mvfrm
+[38/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.RuntimeInitializeOnLoadManagerInitializerModule.dll_849DE52C07A02F6E.mvfrm
+[39/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.SharedInternalsModule.dll_F0F561FE9D5B34AD.mvfrm
+[40/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ScreenCaptureModule.dll_1218E176C1DEF5D6.mvfrm
+[41/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.Physics2DModule.dll_F0548BB87D5DF4A5.mvfrm
+[42/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PhysicsModule.dll_77DE190333EE7913.mvfrm
+[43/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PropertiesModule.dll_051CF1071CEC265B.mvfrm
+[44/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.PerformanceReportingModule.dll_8CBCF2DBB98E0786.mvfrm
+[45/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.LocalizationModule.dll_4B20D447737E4311.mvfrm
+[46/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ParticleSystemModule.dll_2D3794C1BD1AAD4D.mvfrm
+[47/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.JSONSerializeModule.dll_F83133F1AD72C974.mvfrm
+[48/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InputModule.dll_3FAA7EC3F734BEA6.mvfrm
+[49/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.InputLegacyModule.dll_9CD828E547AA0C2F.mvfrm
+[50/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.HotReloadModule.dll_24F759CDB7941892.mvfrm
+[51/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ImageConversionModule.dll_6CE42329262D395D.mvfrm
+[52/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GIModule.dll_7A8FA3057CD63B8A.mvfrm
+[53/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.dll_279B678D1128531E.mvfrm
+[54/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.IMGUIModule.dll_1194567A472E2DE3.mvfrm
+[55/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GridModule.dll_BDC952992C0B81BE.mvfrm
+[56/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.DSPGraphModule.dll_B9D640BE913D44C5.mvfrm
+[57/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.GameCenterModule.dll_D7E1B1C8AA00C21F.mvfrm
+[58/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.DirectorModule.dll_B484DF551EDC73A4.mvfrm
+[59/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.CrashReportingModule.dll_DA254B754F0921BF.mvfrm
+[60/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ContentLoadModule.dll_A4A967077E3AFE2B.mvfrm
+[61/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterRendererModule.dll_00F22578A4088169.mvfrm
+[62/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.CoreModule.dll_E05836AB13B6EBC7.mvfrm
+[63/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClusterInputModule.dll_0CD409F4DC025018.mvfrm
+[64/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ClothModule.dll_401D140E5B1978E6.mvfrm
+[65/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AssetBundleModule.dll_0B930DC6AFB8563E.mvfrm
+[66/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AudioModule.dll_D934B71380FC9A02.mvfrm
+[67/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.ARModule.dll_9BC61EFB3E44B239.mvfrm
+[68/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AnimationModule.dll_A3AE9BC7DC60FD10.mvfrm
+[69/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsSamplesModule.dll_834E9B286B602C95.mvfrm
+[70/92      0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp2
+[71/92      0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.UnityAdditionalFile.txt
+[72/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AndroidJNIModule.dll_AD9467ADE3BFD12E.mvfrm
+[73/92      0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.rsp
+[74/92      0s] WriteText Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll.mvfrm.rsp
+[75/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AIModule.dll_E25359F7E1275370.mvfrm
+[76/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UnityConnectModule.dll_8D3794DF2A7A7D52.mvfrm
+[77/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEngine.AccessibilityModule.dll_9819AAB5AE3768EA.mvfrm
+[78/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIElementsModule.dll_2F4B7EDA9AA06258.mvfrm
+[79/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.UIBuilderModule.dll_29B1CCBB74BCA19E.mvfrm
+[80/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreTextEngineModule.dll_7729434900FFABB8.mvfrm
+[81/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.TextCoreFontEngineModule.dll_2F410CD7717BF29A.mvfrm
+[82/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.SceneViewModule.dll_13D902A6F726F578.mvfrm
+[83/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.SceneTemplateModule.dll_65743F1EADC1414D.mvfrm
+[84/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.PresetsUIModule.dll_908F5881045C806F.mvfrm
+[85/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.QuickSearchModule.dll_C7A9DAD54D51A14C.mvfrm
+[86/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.GraphViewModule.dll_D5291F9F0204286A.mvfrm
+[87/92      0s] MovedFromExtractor Library/Bee/artifacts/mvdfrm/UnityEditor.EditorToolbarModule.dll_41D4CE60AED49715.mvfrm
+[88/92      0s] MovedFromExtractorCombine Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll.mvfrm
+[89/92      4s] Csc Library/Bee/artifacts/1900b0aE.dag/Assembly-CSharp.dll (+2 others)
+[90/92      0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.pdb
+[91/92      0s] CopyFiles Library/ScriptAssemblies/Assembly-CSharp.dll
+*** Tundra build success (6.34 seconds), 91 items updated, 92 evaluated
+AssetDatabase: script compilation time: 8.736926s
+Begin MonoManager ReloadAssembly
+- Loaded All Assemblies, in  0.183 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Start importing Assets using Guid(00000000000000001000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '93ad63751633d8931d579dd8b88b788a') in 0.020135 seconds
+Start importing ProjectSettings/InputManager.asset using Guid(00000000000000002000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a3cfdfd5bc6102f343b4829a8ce79dc0') in 0.002462 seconds
+Start importing ProjectSettings/TagManager.asset using Guid(00000000000000003000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '27bc3806c41bdb543a74bc55adc72a8f') in 0.001707 seconds
+Start importing ProjectSettings/ProjectSettings.asset using Guid(00000000000000004000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '0597c7e638911850358d01bcc00020f9') in 0.002439 seconds
+Start importing ProjectSettings/AudioManager.asset using Guid(00000000000000006000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '292f6cd681078f98ae77be02f37bb3f0') in 0.001646 seconds
+Start importing ProjectSettings/TimeManager.asset using Guid(00000000000000007000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c15cae83774660c90452602a6b058633') in 0.002848 seconds
+Start importing ProjectSettings/DynamicsManager.asset using Guid(00000000000000008000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f7205c1fb64784122d43501b0a64ec37') in 0.001903 seconds
+Start importing ProjectSettings/QualitySettings.asset using Guid(00000000000000009000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '501a5b1271de8da946e0d9f62dd70a3d') in 0.002345 seconds
+Start importing ProjectSettings/EditorBuildSettings.asset using Guid(0000000000000000b000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '42a7dea221178c8ff8a7f6c54a05ebc0') in 0.001616 seconds
+Start importing ProjectSettings/EditorSettings.asset using Guid(0000000000000000c000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '833fd8b95bc379c0fa32edbb3836570f') in 0.001676 seconds
+Start importing ProjectSettings/NavMeshAreas.asset using Guid(00000000000000004100000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5fe2fb6b529ee761bb20746a7ab1b241') in 0.001606 seconds
+Start importing ProjectSettings/Physics2DSettings.asset using Guid(00000000000000005100000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '38971527cf446bd70982f05c976f6c26') in 0.001638 seconds
+Start importing ProjectSettings/GraphicsSettings.asset using Guid(00000000000000006100000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1a6efcc7357d78aec34b1ea3df512eae') in 0.001614 seconds
+Start importing ProjectSettings/ClusterInputManager.asset using Guid(00000000000000007100000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'eaff7db4dd05d8ff0818f60bff250dfd') in 0.002478 seconds
+Start importing ProjectSettings/UnityConnectSettings.asset using Guid(0000000000000000a100000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c3a39ff2c32568df75109901a2a78ca8') in 0.002329 seconds
+Start importing ProjectSettings/PresetManager.asset using Guid(0000000000000000b100000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f8e82747b2c0e3f6eee0b9346750641f') in 0.001953 seconds
+Start importing ProjectSettings/VFXManager.asset using Guid(0000000000000000c100000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9d4e3f0ad308b868a18fd91ec78e7954') in 0.001676 seconds
+Start importing ProjectSettings/VersionControlSettings.asset using Guid(0000000000000000d100000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f699c8df73f04ae7374a667632b35689') in 0.001640 seconds
+Start importing ProjectSettings/MemorySettings.asset using Guid(0000000000000000f100000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1a756112cecf39e490a601a9eff03275') in 0.001639 seconds
+Start importing Packages/com.unity.modules.imgui using Guid(c060426bfd6e82575228df6656368eaa) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8902333b06588af5029cfee34ad74076') in 0.000392 seconds
+Start importing Packages/com.unity.modules.animation using Guid(1158e311a3101950348dcecb1bebc42d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4b13bed27054d1939cda218eb185d038') in 0.000330 seconds
+Start importing Packages/com.unity.modules.xr using Guid(515638b803bef8599dbd6d5c8bdaa53e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b6eca1bb10ae9962069ab67697f5fb12') in 0.000314 seconds
+Start importing Packages/com.unity.modules.assetbundle using Guid(b219c86ce508e478367c0a46e1aa9fe4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '81bc1187aed69ff373ff2eba4e66a856') in 0.000345 seconds
+Start importing Packages/com.unity.modules.screencapture using Guid(5469ef0820152a4ae45d400fdc4626e4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '0d671ba702572809a8e7139fbb07a209') in 0.000329 seconds
+Start importing Packages/com.unity.modules.cloth using Guid(c4df1124e2787ee0c8d1a911de17ee73) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '910cec8c5afcdb496070e8dbfebc2b41') in 0.000407 seconds
+Start importing Packages/com.unity.modules.imageconversion using Guid(850c54ee0b9e1aa740b1c67792eb1f26) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4b4518349c1690f615e4983fae26b92c') in 0.000308 seconds
+Start importing Packages/com.unity.modules.terrainphysics using Guid(95f85adeda79e994f011eb2152cf4fc9) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b77b76c8cbb898c790ec5d2914852b17') in 0.000309 seconds
+Start importing Packages/com.unity.modules.unitywebrequest using Guid(c522a644a29fcab2eaf63298c118a65b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '24eb8b7b970b4b15175b837494933af7') in 0.000347 seconds
+Start importing Packages/com.unity.modules.unitywebrequestassetbundle using Guid(d5f0b0adc6826e9dd3b72e292e8438be) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b8ddc3c9b7e6078e04ce2334fde66660') in 0.000329 seconds
+Start importing Packages/com.unity.modules.subsystems using Guid(56b94a5b6990c879bb0f057719d1064b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4cf0f96025ee9e15a99f570070cfaec3') in 0.000312 seconds
+Start importing Assets/Scripts using Guid(c6c9ebc1392c238498b3e00c66de501d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '851bade6448457c14513b6c0e38230b3') in 0.007418 seconds
+Start importing Packages/com.unity.modules.unityanalytics using Guid(d6c6a000a805f00649b36b542e8426c2) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd703373e9673027352a22fcb397757c7') in 0.000469 seconds
+Start importing Packages/com.unity.modules.physics using Guid(d6db7caf2e852b75ebb9c6098418179c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f9fd01135c8ca7bc4b5b7765199fb38d') in 0.000379 seconds
+Start importing Packages/com.unity.modules.vr using Guid(178008567c08e6d84014fa87825d10bb) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b79c3fdf3877458333c6c76a155f763e') in 0.000334 seconds
+Start importing Packages/com.unity.modules.physics2d using Guid(376c84ea405e0f2b80562c23bb977216) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ed680e3c20e465a0368371a1f9053e23') in 0.000365 seconds
+Start importing Packages/com.unity.modules.wind using Guid(b77b1ad9c05af0412725856c6c53b037) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd5e232f574be5c0e71654505618918ab') in 0.000319 seconds
+Start importing Packages/com.unity.modules.uielements using Guid(2808ba6bccb2478ec9c7209d8bf1f3cc) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4965993930d81dfc0a45764e728bf8b1') in 0.000334 seconds
+Start importing Packages/com.unity.modules.unitywebrequestaudio using Guid(38e3a8976f0b9c586b6dfbcef4e4066c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2cd35b792eaa8cbe96f21d879a3e72f1') in 0.000348 seconds
+Start importing Packages/com.unity.modules.particlesystem using Guid(48b10b41f58d5b49717f376cda59eeb8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'ca7262f9ef295b5a00187abd4a30050a') in 0.000319 seconds
+Start importing Packages/com.unity.modules.tilemap using Guid(09e28640d754a611467eebfb261ed749) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5ab2a987c09d4dc14787b8fcba65a50a') in 0.000309 seconds
+Start importing Packages/com.unity.modules.ui using Guid(39728903e57c60021f80449a8bbc0096) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b267f7291c549a8f27442256309b573f') in 0.000332 seconds
+Start importing Packages/com.unity.modules.androidjni using Guid(995c08a3305ff9f0dab5e86f340bd9a7) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6f8d08e98fde8d7c4385fb621b6be202') in 0.000313 seconds
+Start importing Packages/com.unity.modules.vehicles using Guid(1cf2469083ffa484da4d78dd70d708e8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '115ceff5840c19dfe9672f6033f8a717') in 0.000340 seconds
+Start importing Packages/com.unity.modules.umbra using Guid(9c7c268fa6492449654839df69f2a2f4) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a8ef4d94cd61c70db1871d39be5ae8ae') in 0.000360 seconds
+Start importing Packages/com.unity.modules.unitywebrequestwww using Guid(dcc8c6e92b172a65719af5ddf47dd968) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '11fed0fc4fd14a07b5d3b1a2b9612519') in 0.000331 seconds
+Start importing Packages/com.unity.modules.jsonserialize using Guid(fc3a810351931f5e6183e16b9beb5563) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd91970cd8c07bdafe4a386e4a343caec') in 0.000307 seconds
+Start importing Packages/com.unity.modules.director using Guid(2d142b475fbfb8cf12ba3a795194300a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9500aec0ed8af64340b39c6fa49089c4') in 0.000308 seconds
+Start importing Packages/com.unity.modules.audio using Guid(2d6ba5cbe47e6ad3c87474c56174d4e0) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f55a45c8f2f862f836c6d034806aa792') in 0.000330 seconds
+Start importing Packages/com.unity.modules.video using Guid(ede0462698a4a5643aa9872c074acd38) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6741298b360b0e950c1f8305af5f2b41') in 0.000333 seconds
+Start importing Packages/com.unity.modules.ai using Guid(fd871a8be47119612f7c254e96a822b7) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '09dfde8fda618d70905d7eae2a2485ab') in 0.000302 seconds
+Start importing Packages/com.unity.modules.terrain using Guid(6e1c8b97ec8aa0464e92506ffe099558) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'bb47b3da1c7fc74d233b2872de82768d') in 0.000313 seconds
+Start importing Packages/com.unity.modules.unitywebrequesttexture using Guid(6f1c7ebc8ac78cb951be24c238cbd3ba) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '95887552146bc47ecce76846c799f4d0') in 0.000317 seconds
+Start importing Assets/Scripts/DefiladeSlice using Guid(eeedd38b590b0e44b8242d8cfbfbea6e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '32cb6f0d5cdfe282f17a0f3e6883066e') in 0.002378 seconds
+Start importing Assets/Scripts/DefiladeSlice/Types.cs using Guid(063cefd6e976fe74bb11a1024a42110a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4b2c6ed801a6afae0a279daf43a4928b') in 0.003599 seconds
+Start importing Assets/Scripts/DefiladeSlice/DemoBootstrap.cs using Guid(46a9bc98501cc1c478a95d92a60ccb33) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '785a2ccd647599875d4ab8ade117f9ac') in 0.003072 seconds
+Start importing Assets/Scripts/DefiladeSlice/CoverSystem.cs using Guid(9ad03a72bf730fb45a32dce248f2bccf) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a9d4ec38f07a3983c6e4a473469d44fa') in 0.002645 seconds
+Start importing Assets/Scripts/DefiladeSlice/SoldierBrain.cs using Guid(ca19e3b1b9fa89649a0f60e40c93427a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8a8354e49ec2508b1dadae254b931318') in 0.003369 seconds
+Start importing Assets/Scripts/DefiladeSlice/Soldier.cs using Guid(faf37392eaa79154584ab5265ea94f55) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e7d3315948aa11a584945003528f5c0d') in 0.003783 seconds
+Start importing Assets/Scripts/DefiladeSlice/DemoHud.cs using Guid(bd0a7eac6ee89984eae68075159d8b0b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6e39800dd662235bc0b0cedeb5c4ba2a') in 0.002803 seconds
+Start importing Assets/Scripts/DefiladeSlice/Squad.cs using Guid(4fcf1fa2c67e7b44c9e9c77afe59f342) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8aa78f7ce13e85ef2ac874ea20cb2ad1') in 0.002512 seconds
+Start importing Assets/Scripts/DefiladeSlice/CoverPoint.cs using Guid(df9da57f71e3bc745966a5e439907f81) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '06240e0e9545e60ec528b88c78dcf957') in 0.002450 seconds
+Start importing Assets/Scripts/DefiladeSlice/TacticalMap.cs using Guid(ef46f404e4ae80c41bf4742391f9965a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '116f1650d3981e359b1a7b763376c5cf') in 0.003976 seconds
+Start importing Packages/com.unity.modules.ui/package.ModuleCompilationTrigger using Guid(51fa60bb2bd1e5bc74e8cc95a7bfd5b7) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'de6b732927334cdcd0a160fab7e0c0ba') in 0.017819 seconds
+Start importing Packages/com.unity.modules.unityanalytics/package.ModuleCompilationTrigger using Guid(71136fc5cf34f2cc10be0e33c0b08019) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '28443bd98fee583c3e370ae0d1280f29') in 0.000787 seconds
+Start importing Packages/com.unity.modules.tilemap/package.ModuleCompilationTrigger using Guid(a1c42005fe7c5d78585a77ce396a5eea) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f4e7f56b0807ad41ede44dd4ddbc8ad1') in 0.000620 seconds
+Start importing Packages/com.unity.modules.assetbundle/package.ModuleCompilationTrigger using Guid(222fc39b0c85d800342910da2cd64781) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '65d89c73641bdd1854f79cbc51606c2c') in 0.000671 seconds
+Start importing Packages/com.unity.modules.unitywebrequest/package.ModuleCompilationTrigger using Guid(d2ec2d1228c8e67cdd913cb5609176a2) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '172c58f0c21bf4c946e0b186250e1d67') in 0.000723 seconds
+Start importing Packages/com.unity.modules.ai/package.ModuleCompilationTrigger using Guid(e2d09a26ce46dc617b54e49a534ace20) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'a24ea1244c90bdf007089df7bfde6c08') in 0.000607 seconds
+Start importing Packages/com.unity.modules.terrain/package.ModuleCompilationTrigger using Guid(23032f4383e95e772bce465c5896d0fd) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e5571763118c2d59b1654f4791e8996c') in 0.000597 seconds
+Start importing Packages/com.unity.modules.imageconversion/package.ModuleCompilationTrigger using Guid(830a36a23cf3ab1e61fa47940a6dc35e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '45ef1d7240373ebfdfbde026e09b19ed') in 0.000624 seconds
+Start importing Packages/com.unity.modules.unitywebrequesttexture/package.ModuleCompilationTrigger using Guid(a31a332ce3485f00f7df8d987302a29c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '174de67cc8335cb19301e6f51a0bbf07') in 0.000623 seconds
+Start importing Packages/com.unity.modules.audio/package.ModuleCompilationTrigger using Guid(042dc296246916648e55a43d0eeb2036) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'be05e67044c0e17bd077fbc81e6daf4f') in 0.000596 seconds
+Start importing Packages/com.unity.modules.unitywebrequestaudio/package.ModuleCompilationTrigger using Guid(553737203d61a8109f9544a97201e1aa) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '05b4da5c39031d20f996abbba25f2a42') in 0.000663 seconds
+Start importing Packages/com.unity.modules.vr/package.ModuleCompilationTrigger using Guid(b5bd8fa6f4c55ab6f09322b86d18b0e3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2f9f25667ba12d3a842ef9ab778941e8') in 0.000590 seconds
+Start importing Packages/com.unity.modules.vehicles/package.ModuleCompilationTrigger using Guid(e5c46c19ce0ce2e0103aa6f82df1043a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '53d84c0805d7c29fb84b8288d8a9a18a') in 0.000660 seconds
+Start importing Packages/com.unity.modules.unitywebrequestassetbundle/package.ModuleCompilationTrigger using Guid(7610600f5c83e01041a6fe849d39279f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '89ae8295d436626749dccea3f1263729') in 0.000768 seconds
+Start importing Packages/com.unity.modules.jsonserialize/package.ModuleCompilationTrigger using Guid(e6a135e3ea9cb46795d1b0e05ac3e1e5) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9ea15046aca71692d8a4dc5833bcdd5f') in 0.000645 seconds
+Start importing Packages/com.unity.modules.video/package.ModuleCompilationTrigger using Guid(f62135e79edb837b2d2ee3c524da864c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2497985b60510e90cafddde8e4d3d1be') in 0.000625 seconds
+Start importing Packages/com.unity.modules.particlesystem/package.ModuleCompilationTrigger using Guid(17f093324b67f5bd57e55b546736750e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6619675033c5b443ad1cd0a8019f6947') in 0.000625 seconds
+Start importing Packages/com.unity.modules.xr/package.ModuleCompilationTrigger using Guid(c7a8b0317f4e68556d7509828e9e211e) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c2010b4fd95e949a214b19afe577caae') in 0.000927 seconds
+Start importing Packages/com.unity.modules.cloth/package.ModuleCompilationTrigger using Guid(082fbee38a82835433261a5e9c00e267) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8f5c231b51acc501dd99da8f56c1df21') in 0.000766 seconds
+Start importing Packages/com.unity.modules.androidjni/package.ModuleCompilationTrigger using Guid(c82e859b16636ddd2ca4a1f63fd34938) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '9742e1e9fa95921e449aa81ce7230bda') in 0.000622 seconds
+Start importing Packages/com.unity.modules.director/package.ModuleCompilationTrigger using Guid(c88e90bad18cceb5d182d0c805883056) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '239967c49a9eb78550a762fa3ed6f4f1') in 0.000679 seconds
+Start importing Packages/com.unity.modules.wind/package.ModuleCompilationTrigger using Guid(2adec19fac7df68adf1fd6eb83197bb1) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f7c6d67054f5a72eaab3cc47de295ed5') in 0.000645 seconds
+Start importing Packages/com.unity.modules.uielements/package.ModuleCompilationTrigger using Guid(8a752aaaadd2410dd9a84e01c1bace9f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f47c08d8297413b7bb65b64358c8d75a') in 0.000762 seconds
+Start importing Packages/com.unity.modules.umbra/package.ModuleCompilationTrigger using Guid(1b6246f2248883964991eac9e9b4817c) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '94d392e4553521c5a25bc32d17c75fb0') in 0.000646 seconds
+Start importing Packages/com.unity.modules.terrainphysics/package.ModuleCompilationTrigger using Guid(cbb1a39d56ce4d9ac1a46ac505893fa7) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '98b919966ab363a4c4ee6c7468f98633') in 0.000649 seconds
+Start importing Packages/com.unity.modules.animation/package.ModuleCompilationTrigger using Guid(db8e609a39b9b231fccc54e5fa4cbd1b) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c19e35bc818eacdec0d71fc29b6f419c') in 0.000598 seconds
+Start importing Packages/com.unity.modules.physics/package.ModuleCompilationTrigger using Guid(5c1ee4056d0ac7ad3c5a16597fcaa38a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e7d8d6b430389f69a13032c5a4e700b5') in 0.000577 seconds
+Start importing Packages/com.unity.modules.subsystems/package.ModuleCompilationTrigger using Guid(8d4bc6bfa28760b29f13174d6b6ea710) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2c935006139ac2e80aa510ae54d59208') in 0.000609 seconds
+Start importing Packages/com.unity.modules.screencapture/package.ModuleCompilationTrigger using Guid(cd561f5f687aed43bf280c27a84f79e3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f0d56b5144b4707feba9a1b583a5d9ab') in 0.000604 seconds
+Start importing Packages/com.unity.modules.unitywebrequestwww/package.ModuleCompilationTrigger using Guid(ae87256f29d9c8b50490f4caf75b2c41) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2bea182a0d15c36db9a34766a6e92ef6') in 0.000643 seconds
+Start importing Packages/com.unity.modules.imgui/package.ModuleCompilationTrigger using Guid(be13c398521e3c1ad21fb9da30ab2ab6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'fb0254cf6fb92f161fb370419b870ba2') in 0.000563 seconds
+Start importing Packages/com.unity.modules.physics2d/package.ModuleCompilationTrigger using Guid(fe6a6957b37b61417b457a1e0541791d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6dd9dd594baf916b36a412720c0b0e0f') in 0.000593 seconds
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Native extension for WindowsStandalone target not found
+Native extension for WebGL target not found
+Mono: successfully reloaded assembly
+- Finished resetting the current domain, in  0.235 seconds
+Domain Reload Profiling: 416ms
+	BeginReloadAssembly (120ms)
+		ExecutionOrderSort (0ms)
+		DisableScriptedObjects (4ms)
+		BackupInstance (0ms)
+		ReleaseScriptingObjects (0ms)
+		CreateAndSetChildDomain (20ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (7ms)
+	initialDomainReloadingComplete (20ms)
+	LoadAllAssembliesAndSetupDomain (7ms)
+		LoadAssemblies (64ms)
+		RebuildTransferFunctionScriptingTraits (0ms)
+		AnalyzeDomain (4ms)
+			TypeCache.Refresh (4ms)
+				TypeCache.ScanAssembly (0ms)
+			ScanForSourceGeneratedMonoScriptInfo (0ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (236ms)
+		ReleaseScriptCaches (0ms)
+		RebuildScriptCaches (0ms)
+		SetupLoadedEditorAssemblies (152ms)
+			LogAssemblyErrors (0ms)
+			InitializePlatformSupportModulesInManaged (4ms)
+			SetLoadedEditorAssemblies (4ms)
+			RefreshPlugins (0ms)
+			BeforeProcessingInitializeOnLoad (11ms)
+			ProcessInitializeOnLoadAttributes (111ms)
+			ProcessInitializeOnLoadMethodAttributes (14ms)
+			AfterProcessingInitializeOnLoad (7ms)
+			EditorAssembliesLoaded (0ms)
+		ExecutionOrderSort2 (0ms)
+		AwakeInstancesAfterBackupRestoration (6ms)
+Start importing Library/BuildPlayer.prefs using Guid(00000000000000005000000000000000) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1d2399cfa7f39703e94ecc115c6bf35d') in 0.061322 seconds
+Start importing Packages/com.unity.modules.subsystems/package.json using Guid(30b312a167534621b316172253b08723) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8d103074d84f086d4a9af75747c2f6bc') in 0.004869 seconds
+Start importing Packages/com.unity.modules.jsonserialize/package.json using Guid(40bf3cec17fa0b49fe04443c8332d638) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4cb97851f8d62df1e6ab2bcc1131bca8') in 0.001984 seconds
+Start importing Packages/com.unity.modules.screencapture/package.json using Guid(80beef77cb19e713c7c2d481b65ed485) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '915f33aea75ed0267003258428b87835') in 0.001765 seconds
+Start importing Packages/com.unity.modules.cloth/package.json using Guid(906c12bc9cd95d3963c6d58f62522c78) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1e7f887860b213e2d2c06957230431f9') in 0.001531 seconds
+Start importing Packages/com.unity.modules.unitywebrequesttexture/package.json using Guid(d0e3ad91972c66f5238f5b9b7d5ae58a) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '5d4619d3dd70f55471b323f0759874dd') in 0.001437 seconds
+Start importing Packages/com.unity.modules.ai/package.json using Guid(f0f13f2ab3d6d13cfc6e4656824bfca8) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8a655a8c1fc9375146d5e2b2addddc65') in 0.001404 seconds
+Start importing Packages/com.unity.modules.assetbundle/package.json using Guid(e1ef8466c8fd01a549f10baa4d51fa17) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '00baa3a46b502d8597c4828f0be746a9') in 0.001524 seconds
+Start importing Packages/com.unity.modules.imgui/package.json using Guid(42fe78c8fe682715a2cb531422e6ccb3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1c377cbac26d3be830176e541d4b45a8') in 0.001416 seconds
+Start importing Packages/com.unity.modules.tilemap/package.json using Guid(92a378669877c05c6071d0fed687bb95) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '42d795d4a2ae8918ee02dd8cb8eac696') in 0.002867 seconds
+Start importing Packages/com.unity.modules.terrainphysics/package.json using Guid(d3cbe921f7b3d9a3257e7c61a5761796) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '8755af631467028e8c2fc6256e33f87a') in 0.001962 seconds
+Start importing Packages/com.unity.modules.unitywebrequestassetbundle/package.json using Guid(05f7f519769978b79b31d063a7fc6fa1) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'b98dd68fc8a61b1075d1d0e4d4f5ffca') in 0.001630 seconds
+Start importing Packages/com.unity.modules.imageconversion/package.json using Guid(953fab16d15d5885b3600fcd6388b2ad) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7514fcff0f4cc89d60d1e08fdccdccf3') in 0.001584 seconds
+Start importing Packages/com.unity.modules.unityanalytics/package.json using Guid(26a4f29db434fd79025c91f6126382cc) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '4d6d3308a159db1f5d0550f9c3f17209') in 0.001514 seconds
+Start importing Packages/com.unity.modules.video/package.json using Guid(96d14b71b907bb52333b2886e665aba6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '026bf71bfee7874d1cf9d8a35dc90f7f') in 0.001434 seconds
+Start importing Packages/com.unity.modules.particlesystem/package.json using Guid(87d720faa37005c08600090e04d8c739) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'e15a5ed90a5c0ee40a32ed4cae931ed8') in 0.001495 seconds
+Start importing Packages/com.unity.modules.physics2d/package.json using Guid(f7a8357347c80dc69c08d0b1a05e2122) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2164253e6a9179f48e8eeeea5d2e8da0') in 0.001416 seconds
+Start importing Packages/com.unity.modules.vr/package.json using Guid(18a4fadfef534684d5af39ca8dc48fe9) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '6eb627a55c2f0d24f5af3c51be0f796e') in 0.001448 seconds
+Start importing Packages/com.unity.modules.wind/package.json using Guid(b83f06ac0c0696e9563230865ca72b81) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'bf90026cde92160287efdfe762ce5d06') in 0.001886 seconds
+Start importing Packages/com.unity.modules.umbra/package.json using Guid(d85e5eeaf8f135aeaaebdc8aa3cff6c3) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'f3cf4c780c133842798b3f84fb33a73d') in 0.002169 seconds
+Start importing Packages/com.unity.modules.audio/package.json using Guid(e9df95f53f1c1d0c9199e235d6c42b50) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'bf7dd32a0adfdff02bb6e261fe2c65c6') in 0.001860 seconds
+Start importing Packages/com.unity.modules.physics/package.json using Guid(1a4266815e998967becf686f9c71f0a6) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '10a6264653d721e914ee67249cced61b') in 0.001807 seconds
+Start importing Packages/com.unity.modules.vehicles/package.json using Guid(6afb166a156df2d20433d981f4bb2832) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '7b261d61babf85bec9c54e7c060ba825') in 0.001716 seconds
+Start importing Packages/com.unity.modules.unitywebrequestwww/package.json using Guid(fa27413e9edb06a6058d6c894eca0338) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '507d0d7ec498ddc1685b3405f8ea52ab') in 0.001496 seconds
+Start importing Packages/com.unity.modules.unitywebrequestaudio/package.json using Guid(4b518b37798c97b0f860962cbf615533) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'd88540080fa16a30d0fd1cfbdbdf0305') in 0.001558 seconds
+Start importing Packages/com.unity.modules.xr/package.json using Guid(2c814623cb42764d304be0c5ddd03ceb) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '48606085dbe33fe4cf503a9207808312') in 0.001505 seconds
+Start importing Packages/com.unity.modules.director/package.json using Guid(ec02776fe29df900b897106d61977735) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '21f7020e60022f10782c65c62b292a12') in 0.001488 seconds
+Start importing Packages/com.unity.modules.terrain/package.json using Guid(6d56244f8c39a851975d3c0bd432c66f) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '2fc143747af9e723987bb962f0e30ea2') in 0.002115 seconds
+Start importing Packages/com.unity.modules.androidjni/package.json using Guid(bd1af0a6633ee94ae21c7d1d702cdc12) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '82a35b2ece263f47ebbcd1382072bd89') in 0.002030 seconds
+Start importing Packages/com.unity.modules.animation/package.json using Guid(7ef8348b8ea834d7e1bc214b07f7fb87) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '039fdd10622960b57a5d589ea8ea1237') in 0.001973 seconds
+Start importing Packages/com.unity.modules.unitywebrequest/package.json using Guid(3fdd83b151eb8d25c5e2f82fc39dcb04) Importer(-1,00000000000000000000000000000000)  -> (artifact id: '1ea4a375232436d7c1c0861fcc1612cf') in 0.001632 seconds
+Start importing Packages/com.unity.modules.uielements/package.json using Guid(4f0f9b9f3ed97ad2b9ba8f1a8e4666c2) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'c4ab688705731c1f6061586accb3c3e4') in 0.001637 seconds
+Start importing Packages/com.unity.modules.ui/package.json using Guid(bfd567a3d1631a761bca9e99fa53d86d) Importer(-1,00000000000000000000000000000000)  -> (artifact id: 'caa1052cac6599612dc942fe5a1c934c') in 0.001718 seconds
+Loading style catalogs (6)
+	StyleSheets/Extensions/base/common.uss
+	UIPackageResources/StyleSheets/Default/Variables/Public/common.uss
+	StyleSheets/Northstar/common.uss
+	StyleSheets/Extensions/fonts/inter.uss
+	StyleSheets/Extensions/base/dark.uss
+	UIPackageResources/StyleSheets/Default/Northstar/Palette/dark.uss
+Refreshing native plugins compatible for Editor in 0.00 ms, found 0 plugins.
+Preloading 0 native plugins for Editor in 0.00 ms.
+Asset Pipeline Refresh (id=a67f8395f9c3b5e4786f8cbf635b2c5c): Total: 9.795 seconds - Initiated by InitialRefreshV2(ForceSynchronousImport)
+	Summary:
+		Imports: total=127 (actual=127, local cache=0, cache server=0)
+		Asset DB Process Time: managed=5 ms, native=421 ms
+		Asset DB Callback time: managed=174 ms, native=13 ms
+		Scripting: domain reloads=1, domain reload time=434 ms, compile time=8737 ms, other=7 ms
+		Project Asset Count: scripts=94, non-scripts=33
+		Asset File Changes: new=127, changed=127, moved=0, deleted=0
+		Scan Filter Count: 0
+	InvokeBeforeRefreshCallbacks: 0.679ms
+	ApplyChangesToAssetFolders: 0.060ms
+	Scan: 46.478ms
+	OnSourceAssetsModified: 2.828ms
+	GetAllGuidsForCategorization: 0.024ms
+	CategorizeAssets: 1.133ms
+	ImportOutOfDateAssets: 523.991ms (-8499.010ms without children)
+		ImportManagerImport: 285.735ms (13.640ms without children)
+			ImportInProcess: 272.015ms
+			UpdateCategorizedAssets: 0.080ms
+		CompileScripts: 8737.029ms
+		ReloadNativeAssets: 0.001ms
+		UnloadImportedAssets: 0.081ms
+		ReloadImportedAssets: 0.009ms
+		EnsureUptoDateAssetsAreRegisteredWithGuidPM: 0.028ms
+		InitializingProgressBar: 0.007ms
+		PostProcessAllAssetNotificationsAddChangedAssets: 0.001ms
+		OnDemandSchedulerStart: 0.111ms
+	PostProcessAllAssets: 186.061ms
+	Hotreload: 1.628ms
+	GatherAllCurrentPrimaryArtifactRevisions: 0.007ms
+	UnloadStreamsBegin: 0.075ms
+	PersistCurrentRevisions: 0.085ms
+	UnloadStreamsEnd: 0.003ms
+	GenerateScriptTypeHashes: 0.002ms
+	Untracked: 9032.444ms
+Application.AssetDatabase Initial Refresh End
+Scanning for USB devices : 2.846ms
+Initializing Unity extensions:
+[Licensing::Client] Successfully resolved entitlements
+[MODES] ModeService[none].Initialize
+[MODES] ModeService[none].LoadModes
