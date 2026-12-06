@@ -28,6 +28,7 @@ mono_crash.*.json
 /Assets/
 
 # Unity 切片自动生成的目录
+UnityPort/*.log
 UnityPort/Library/
 UnityPort/Temp/
 UnityPort/Logs/
