@@ -1,0 +1,64 @@
+{
+ "what": "THE BLOCKS' TOPS (BlockTops, panel_block.gdshaderinc tops_*): Poly Haven scans as array layers",
+ "baked_by": "tools/bake_block_tops.py",
+ "licence": "CC0 1.0 (Poly Haven): https://polyhaven.com/license",
+ "size": 1024,
+ "layers": {
+  "bitumen": 0,
+  "concrete": 1,
+  "snow": 2
+ },
+ "metres": {
+  "bitumen": 20.0,
+  "concrete": 1.8,
+  "snow": 2.0,
+  "thin": 2.0
+ },
+ "means": {
+  "bitumen": [
+   0.0434,
+   0.0377,
+   0.035
+  ],
+  "concrete": [
+   0.3557,
+   0.3185,
+   0.2626
+  ],
+  "snow": [
+   0.3854,
+   0.3849,
+   0.3947
+  ]
+ },
+ "sources": [
+  {
+   "asset": "bitumen",
+   "metres": 20.0,
+   "by": "Rob Tuytel",
+   "on": "the blocks' flat roofs: the rolled felt, bare or under a thin fall",
+   "url": "https://polyhaven.com/a/bitumen"
+  },
+  {
+   "asset": "concrete_wall_009",
+   "metres": 1.8,
+   "by": "Rob Tuytel",
+   "on": "the parapets' inner faces and copings, the head-houses, the vents",
+   "url": "https://polyhaven.com/a/concrete_wall_009"
+  },
+  {
+   "asset": "snow_02",
+   "metres": 2.0,
+   "by": "Rob Tuytel",
+   "on": "the snow lying on a winter roof: its grain and relief",
+   "url": "https://polyhaven.com/a/snow_02"
+  },
+  {
+   "asset": "snow_floor",
+   "metres": 2.0,
+   "by": "Rob Tuytel",
+   "on": "a thin fall on a roof: where it lets the felt through, grain by grain",
+   "url": "https://polyhaven.com/a/snow_floor"
+  }
+ ]
+}

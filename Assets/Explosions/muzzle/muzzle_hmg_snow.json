@@ -1,0 +1,350 @@
+{
+ "about": "Explogen muzzle blast, one take per gun bearing; tools/bake_muzzle_blast.py",
+ "shot": "G2",
+ "style": "snow",
+ "cols": 16,
+ "rows": 38,
+ "cell": 128,
+ "depth_cell": 64,
+ "anchor_y": 2.3,
+ "frames": 38,
+ "times": [
+  0.0333,
+  0.0667,
+  0.1,
+  0.1333,
+  0.1667,
+  0.2,
+  0.2333,
+  0.2667,
+  0.3,
+  0.3333,
+  0.3667,
+  0.4,
+  0.4667,
+  0.5333,
+  0.6,
+  0.6667,
+  0.7333,
+  0.8,
+  0.8667,
+  0.9333,
+  1.0,
+  1.0667,
+  1.1333,
+  1.2,
+  1.3333,
+  1.4667,
+  1.6,
+  1.7333,
+  1.8667,
+  2.0,
+  2.1333,
+  2.2667,
+  2.4,
+  2.5333,
+  2.6667,
+  2.8,
+  2.9333,
+  3.0667
+ ],
+ "depth_m": 9.0,
+ "border": 4,
+ "premultiplied": "linear, stored sRGB",
+ "shadow": {
+  "cell": 64,
+  "value": "0 = full sun, 255 = sun blocked",
+  "rect": "per take shadow_rect: x0, z0, x1, z1 metres from the ground under the muzzle, in the shot's frame (+x along the bore)"
+ },
+ "yaw_meaning": "the gun points along world (cos yaw, 0, -sin yaw) under the default camera (yaw 45)",
+ "takes": [
+  {
+   "yaw": 9.34,
+   "bore_angle": -0.39273,
+   "shadow_rect": [
+    3.1539,
+    -1.6512,
+    7.8833,
+    0.6009
+   ],
+   "anchor_uv": [
+    0.14267,
+    0.42456
+   ],
+   "cell_m": 2.8188,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y0093"
+  },
+  {
+   "yaw": 45.0,
+   "bore_angle": 0.0,
+   "shadow_rect": [
+    2.7034,
+    0.9387,
+    7.3203,
+    3.5286
+   ],
+   "anchor_uv": [
+    0.10588,
+    0.56965
+   ],
+   "cell_m": 3.2083,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y0450"
+  },
+  {
+   "yaw": 80.66,
+   "bore_angle": 0.39273,
+   "shadow_rect": [
+    1.127,
+    2.4026,
+    5.1808,
+    6.1186
+   ],
+   "anchor_uv": [
+    0.14839,
+    0.67026
+   ],
+   "cell_m": 2.8646,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y0807"
+  },
+  {
+   "yaw": 105.0,
+   "bore_angle": 0.78539,
+   "shadow_rect": [
+    -0.4495,
+    2.853,
+    3.2665,
+    6.6816
+   ],
+   "anchor_uv": [
+    0.23284,
+    0.80926
+   ],
+   "cell_m": 2.2458,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y1050"
+  },
+  {
+   "yaw": 121.55,
+   "bore_angle": 1.17808,
+   "shadow_rect": [
+    -1.8008,
+    2.6278,
+    2.0278,
+    6.4564
+   ],
+   "anchor_uv": [
+    0.3863,
+    0.82097
+   ],
+   "cell_m": 2.3604,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y1216"
+  },
+  {
+   "yaw": 135.0,
+   "bore_angle": 1.5708,
+   "shadow_rect": [
+    -3.0394,
+    2.4026,
+    1.2396,
+    5.8934
+   ],
+   "anchor_uv": [
+    0.48635,
+    0.82902
+   ],
+   "cell_m": 2.3604,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y1350"
+  },
+  {
+   "yaw": 148.45,
+   "bore_angle": 1.96351,
+   "shadow_rect": [
+    -4.1655,
+    1.8396,
+    0.4513,
+    5.1051
+   ],
+   "anchor_uv": [
+    0.58264,
+    0.82872
+   ],
+   "cell_m": 2.3375,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y1485"
+  },
+  {
+   "yaw": 165.0,
+   "bore_angle": 2.3562,
+   "shadow_rect": [
+    -5.1789,
+    1.0513,
+    -0.2243,
+    3.8665
+   ],
+   "anchor_uv": [
+    0.74307,
+    0.80308
+   ],
+   "cell_m": 2.2917,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y1650"
+  },
+  {
+   "yaw": 189.34,
+   "bore_angle": 2.74886,
+   "shadow_rect": [
+    -6.0798,
+    -0.5251,
+    -0.7873,
+    1.727
+   ],
+   "anchor_uv": [
+    0.86495,
+    0.67302
+   ],
+   "cell_m": 2.8188,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y1893"
+  },
+  {
+   "yaw": 225.0,
+   "bore_angle": 3.14159,
+   "shadow_rect": [
+    -5.4041,
+    -3.5655,
+    -0.3369,
+    -0.863
+   ],
+   "anchor_uv": [
+    0.88742,
+    0.57635
+   ],
+   "cell_m": 3.2083,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y2250"
+  },
+  {
+   "yaw": 260.66,
+   "bore_angle": -2.74886,
+   "shadow_rect": [
+    -2.8142,
+    -6.0428,
+    1.3522,
+    -2.4394
+   ],
+   "anchor_uv": [
+    0.85823,
+    0.43651
+   ],
+   "cell_m": 2.8417,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y2607"
+  },
+  {
+   "yaw": 285.0,
+   "bore_angle": -2.3562,
+   "shadow_rect": [
+    -0.7873,
+    -6.6058,
+    3.0413,
+    -2.7773
+   ],
+   "anchor_uv": [
+    0.747,
+    0.33615
+   ],
+   "cell_m": 2.4292,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y2850"
+  },
+  {
+   "yaw": 301.55,
+   "bore_angle": -1.96351,
+   "shadow_rect": [
+    0.4513,
+    -6.3806,
+    4.2799,
+    -2.6646
+   ],
+   "anchor_uv": [
+    0.59201,
+    0.3078
+   ],
+   "cell_m": 2.5667,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y3016"
+  },
+  {
+   "yaw": 315.0,
+   "bore_angle": -1.5708,
+   "shadow_rect": [
+    1.2396,
+    -5.9302,
+    5.406,
+    -2.4394
+   ],
+   "anchor_uv": [
+    0.51645,
+    0.3039
+   ],
+   "cell_m": 2.6125,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y3150"
+  },
+  {
+   "yaw": 328.45,
+   "bore_angle": -1.17808,
+   "shadow_rect": [
+    2.0278,
+    -5.142,
+    6.3068,
+    -1.8764
+   ],
+   "anchor_uv": [
+    0.42474,
+    0.3078
+   ],
+   "cell_m": 2.5667,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y3285"
+  },
+  {
+   "yaw": 345.0,
+   "bore_angle": -0.78539,
+   "shadow_rect": [
+    2.5908,
+    -3.7907,
+    7.2077,
+    -1.0882
+   ],
+   "anchor_uv": [
+    0.26626,
+    0.33051
+   ],
+   "cell_m": 2.475,
+   "clip": 2.512,
+   "depth": true,
+   "view": "snow_y3450"
+  }
+ ]
+}

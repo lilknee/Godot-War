@@ -1,0 +1,29 @@
+[remap]
+
+importer="2d_array_texture"
+type="CompressedTexture2DArray"
+uid="uid://cj77mluxfho2f"
+path.bptc="res://.godot/imported/rooms_surf_albedo_half.png-34384a64d48c7dde82405de3167303bd.bptc.ctexarray"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+
+[deps]
+
+source_file="res://Assets/Buildings/Rooms/rooms_surf_albedo_half.png"
+dest_files=["res://.godot/imported/rooms_surf_albedo_half.png-34384a64d48c7dde82405de3167303bd.bptc.ctexarray"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=true
+compress/lossy_quality=1.0
+compress/uastc_level=2
+compress/rdo_quality_loss=0
+compress/hdr_compression=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+slices/horizontal=28
+slices/vertical=1

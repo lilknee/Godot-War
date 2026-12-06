@@ -1,0 +1,45 @@
+{
+ "layers": [
+  "rubble",
+  "concrete_debris",
+  "brick_gravel"
+ ],
+ "metres": 2.0,
+ "mean": [
+  [
+   0.3595,
+   0.2931,
+   0.2495
+  ],
+  [
+   0.291,
+   0.2411,
+   0.1914
+  ],
+  [
+   0.1208,
+   0.0574,
+   0.0299
+  ]
+ ],
+ "credits": {
+  "rubble": {
+   "authors": "Amal Kumar",
+   "use": "broken plaster and concrete shards in their dust",
+   "url": "https://polyhaven.com/a/rubble",
+   "licence": "CC0 1.0"
+  },
+  "concrete_debris": {
+   "authors": "Amal Kumar",
+   "use": "crushed concrete with chips of brick",
+   "url": "https://polyhaven.com/a/concrete_debris",
+   "licence": "CC0 1.0"
+  },
+  "brick_gravel": {
+   "authors": "Dimitrios Savva",
+   "use": "crushed brick",
+   "url": "https://polyhaven.com/a/brick_gravel",
+   "licence": "CC0 1.0"
+  }
+ }
+}

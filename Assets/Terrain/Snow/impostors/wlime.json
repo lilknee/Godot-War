@@ -1,0 +1,559 @@
+{
+ "layers": [
+  {
+   "bake": "wlime",
+   "object": "Tilia 11m",
+   "turn": 0,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 10.905,
+   "box": [
+    0.19952,
+    0.23242,
+    0.8137,
+    0.97168
+   ],
+   "foot": {
+    "h": 1.955,
+    "r": 0.242,
+    "node": "Tilia 11m__foot",
+    "tris": 899,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 11m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.23242,
+    0.24414,
+    0.73047,
+    0.99219
+   ],
+   "fall": {
+    "node": "Tilia 11m__fall",
+    "tris": 44376,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 11m",
+   "turn": 1,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 10.905,
+   "box": [
+    0.19111,
+    0.23926,
+    0.78726,
+    0.97461
+   ],
+   "foot": {
+    "h": 1.955,
+    "r": 0.242,
+    "node": "Tilia 11m__foot",
+    "tris": 899,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 11m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.27148,
+    0.25195,
+    0.75781,
+    0.9668
+   ],
+   "fall": {
+    "node": "Tilia 11m__fall",
+    "tris": 44376,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 11m",
+   "turn": 2,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 10.905,
+   "box": [
+    0.1851,
+    0.25488,
+    0.79928,
+    0.96973
+   ],
+   "foot": {
+    "h": 1.955,
+    "r": 0.242,
+    "node": "Tilia 11m__foot",
+    "tris": 899,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 11m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.26953,
+    0.22461,
+    0.76953,
+    0.9707
+   ],
+   "fall": {
+    "node": "Tilia 11m__fall",
+    "tris": 44376,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 11m",
+   "turn": 3,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 10.905,
+   "box": [
+    0.21394,
+    0.22168,
+    0.80889,
+    0.9541
+   ],
+   "foot": {
+    "h": 1.955,
+    "r": 0.242,
+    "node": "Tilia 11m__foot",
+    "tris": 899,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 11m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.24219,
+    0.24805,
+    0.72852,
+    0.96875
+   ],
+   "fall": {
+    "node": "Tilia 11m__fall",
+    "tris": 44376,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 12.5m",
+   "turn": 0,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 12.579,
+   "box": [
+    0.15264,
+    0.11523,
+    0.9375,
+    0.95312
+   ],
+   "foot": {
+    "h": 2.51,
+    "r": 0.276,
+    "node": "Tilia 12.5m__foot",
+    "tris": 899,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 12.5m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.17383,
+    0.12695,
+    0.79688,
+    0.96484
+   ],
+   "fall": {
+    "node": "Tilia 12.5m__fall",
+    "tris": 45305,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 12.5m",
+   "turn": 1,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 12.579,
+   "box": [
+    0.08053,
+    0.12598,
+    0.89423,
+    0.97852
+   ],
+   "foot": {
+    "h": 2.51,
+    "r": 0.276,
+    "node": "Tilia 12.5m__foot",
+    "tris": 899,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 12.5m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.18555,
+    0.14258,
+    0.76172,
+    0.93945
+   ],
+   "fall": {
+    "node": "Tilia 12.5m__fall",
+    "tris": 45305,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 12.5m",
+   "turn": 2,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 12.579,
+   "box": [
+    0.0637,
+    0.13379,
+    0.84736,
+    0.94531
+   ],
+   "foot": {
+    "h": 2.51,
+    "r": 0.276,
+    "node": "Tilia 12.5m__foot",
+    "tris": 899,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 12.5m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.20312,
+    0.12891,
+    0.82617,
+    0.96289
+   ],
+   "fall": {
+    "node": "Tilia 12.5m__fall",
+    "tris": 45305,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 12.5m",
+   "turn": 3,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 12.579,
+   "box": [
+    0.10697,
+    0.12695,
+    0.91947,
+    0.95605
+   ],
+   "foot": {
+    "h": 2.51,
+    "r": 0.276,
+    "node": "Tilia 12.5m__foot",
+    "tris": 899,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 12.5m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.23828,
+    0.12109,
+    0.81445,
+    0.97461
+   ],
+   "fall": {
+    "node": "Tilia 12.5m__fall",
+    "tris": 45305,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 14m",
+   "turn": 0,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 13.97,
+   "box": [
+    0.03005,
+    0.01074,
+    0.95913,
+    1.0
+   ],
+   "foot": {
+    "h": 2.516,
+    "r": 0.402,
+    "node": "Tilia 14m__foot",
+    "tris": 900,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 14m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.12305,
+    0.05469,
+    0.87305,
+    0.95312
+   ],
+   "fall": {
+    "node": "Tilia 14m__fall",
+    "tris": 45661,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 14m",
+   "turn": 1,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 13.97,
+   "box": [
+    0.00361,
+    0.05176,
+    1.0,
+    0.9541
+   ],
+   "foot": {
+    "h": 2.516,
+    "r": 0.402,
+    "node": "Tilia 14m__foot",
+    "tris": 900,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 14m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.10742,
+    0.01953,
+    0.89062,
+    0.99023
+   ],
+   "fall": {
+    "node": "Tilia 14m__fall",
+    "tris": 45661,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 14m",
+   "turn": 2,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 13.97,
+   "box": [
+    0.03966,
+    0.0127,
+    0.97115,
+    1.0
+   ],
+   "foot": {
+    "h": 2.516,
+    "r": 0.402,
+    "node": "Tilia 14m__foot",
+    "tris": 900,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 14m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.12695,
+    0.0,
+    0.87695,
+    0.98633
+   ],
+   "fall": {
+    "node": "Tilia 14m__fall",
+    "tris": 45661,
+    "glb": "wlime_fall.gltf"
+   }
+  },
+  {
+   "bake": "wlime",
+   "object": "Tilia 14m",
+   "turn": 3,
+   "metres": 10.316901713907718,
+   "metres_v": 12.697725186347961,
+   "anchor": [
+    0.5,
+    0.9981787139531438
+   ],
+   "sun_metres": 13.112054562568666,
+   "sun_anchor": [
+    0.5,
+    1.0256887685800546
+   ],
+   "height": 13.97,
+   "box": [
+    0.0,
+    0.0,
+    0.99639,
+    0.97656
+   ],
+   "foot": {
+    "h": 2.516,
+    "r": 0.402,
+    "node": "Tilia 14m__foot",
+    "tris": 900,
+    "glb": "wlime_3d.glb"
+   },
+   "near": {
+    "node": "Tilia 14m__near",
+    "tris": 110000,
+    "glb": "wlime_near.glb"
+   },
+   "sun_box": [
+    0.10938,
+    0.03516,
+    0.89258,
+    1.0
+   ],
+   "fall": {
+    "node": "Tilia 14m__fall",
+    "tris": 45661,
+    "glb": "wlime_fall.gltf"
+   }
+  }
+ ],
+ "sun_elev": -28.6,
+ "sun_azim": -73.4,
+ "count": 12
+}

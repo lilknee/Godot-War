@@ -1,0 +1,108 @@
+{
+  "sheet": "exp_xg_cookoff_geyser_1_snow.png",
+  "cols": 14,
+  "rows": 12,
+  "frames": 168,
+  "ease": 1.0,
+  "duration": 7.0,
+  "source": "JangaFX EmberGen, delivered exp_xg_cookoff_geyser_1_snow, packed by tools/embergen.py",
+  "anchor": "center",
+  "premultiplied": true,
+  "keyed": "none -- rendered alpha",
+  "argv": "_source/explosions/embergen/exp_xg_cookoff_geyser_1_snow_20260928-174051/sheet_16x14_1024px.png --name exp_xg_cookoff_geyser_1_snow --cell 224 --regrid 11 8 --top-feather 0.05 --companion-scale 0.5 --duration 8.18 --shadow-list _source/explosions/embergen/exp_xg_cookoff_geyser_1_snow_20260928-174051/shadow_frames.json --shadow-json _source/explosions/explogen/exp_xg_cookoff_geyser_1_snow/exp_xg_cookoff_geyser_1_snow_shadow.json --depth-list _source/explosions/embergen/exp_xg_cookoff_geyser_1_snow_20260928-174051/depth_frames.json --ground-list _source/explosions/embergen/exp_xg_cookoff_geyser_1_snow_20260928-174051/ground_frames.json --origin 0.500000 0.967566 --ortho-w 25.0766 --depth-scale 512 --depth-offset -64 --cell 640 --cell-crop 0.42 --regrid 14 12 --duration 7 --auto-trim 0",
+  "cell_aspect": 0.42031,
+  "pack_px": 1024,
+  "ortho_w": 25.0766,
+  "origin": [
+    0.52558,
+    0.03243
+  ],
+  "thumb_cell": 85,
+  "content": [
+    0.1152,
+    0.0719,
+    0.8848,
+    0.8891
+  ],
+  "deck": 0.0719,
+  "base": [
+    0.0786,
+    0.079,
+    0.0815,
+    0.0844,
+    0.0844,
+    0.0844,
+    0.0844,
+    0.0844,
+    0.0844,
+    0.0844,
+    0.0844,
+    0.0844,
+    0.1089,
+    0.1145,
+    0.1145,
+    0.1145,
+    0.1145,
+    0.1145,
+    0.1145,
+    0.1145,
+    0.1154,
+    0.1875,
+    0.2844,
+    0.3417,
+    0.375,
+    0.485,
+    0.5759,
+    0.6047,
+    0.6047,
+    0.6047,
+    0.6047,
+    0.6047
+  ],
+  "centroid": 0.4021,
+  "late_color": [
+    0.9882,
+    0.5054,
+    0.2035
+  ],
+  "upright": false,
+  "camera_pitch": -35.264,
+  "seat_follow": 0.0,
+  "letterboxed": false,
+  "flow_scale": 0.14949315786361694,
+  "relief": 2.2,
+  "sphere": 1.15,
+  "data_sheet": "exp_xg_cookoff_geyser_1_snow_data.png",
+  "flow_sheet": "exp_xg_cookoff_geyser_1_snow_flow.png",
+  "source_frames": 168,
+  "ground_sheet": "exp_xg_cookoff_geyser_1_snow_ground.png",
+  "ground_cell_px": [
+    256,
+    110
+  ],
+  "shadow_rect": [
+    -6.5294,
+    -17.9921,
+    50.4663,
+    6.3876
+  ],
+  "shadow_sun": [
+    -0.84139,
+    0.47869,
+    0.25083
+  ],
+  "depth_sheet": "exp_xg_cookoff_geyser_1_snow_depth.png",
+  "depth_range": [
+    -14.46,
+    -0.6227
+  ],
+  "depth_cell_px": [
+    134,
+    320
+  ],
+  "foot_color": [
+    0.9999,
+    0.7328,
+    0.4534
+  ]
+}

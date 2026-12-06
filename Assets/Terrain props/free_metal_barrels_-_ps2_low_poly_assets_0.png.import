@@ -1,0 +1,44 @@
+[remap]
+
+importer="texture"
+type="CompressedTexture2D"
+uid="uid://dkx823xlh6xp2"
+path.s3tc="res://.godot/imported/free_metal_barrels_-_ps2_low_poly_assets_0.png-ef103325cd3c4a990b69275b0e334bad.s3tc.ctex"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+generator_parameters={
+"md5": "9fc0a32231851b59342b74e244ab76ec"
+}
+
+[deps]
+
+source_file="res://Assets/Terrain props/free_metal_barrels_-_ps2_low_poly_assets_0.png"
+dest_files=["res://.godot/imported/free_metal_barrels_-_ps2_low_poly_assets_0.png-ef103325cd3c4a990b69275b0e334bad.s3tc.ctex"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=1.0
+compress/uastc_level=2
+compress/rdo_quality_loss=0
+compress/hdr_compression=0
+compress/normal_map=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+roughness/mode=0
+roughness/src_normal=""
+process/channel_remap/red=0
+process/channel_remap/green=1
+process/channel_remap/blue=2
+process/channel_remap/alpha=3
+process/fix_alpha_border=false
+process/premult_alpha=false
+process/normal_map_invert_y=false
+process/hdr_as_srgb=false
+process/hdr_clamp_exposure=false
+process/size_limit=0
+detect_3d/compress_to=0

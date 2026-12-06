@@ -1,0 +1,123 @@
+[gd_scene load_steps=3 format=3 uid="uid://bdn5fqm81rhy6"]
+
+[ext_resource type="Script" uid="uid://dmtkflr7lmh5h" path="res://addons/sentry/user_feedback/user_feedback_form.gd" id="1"]
+[ext_resource type="Texture2D" uid="uid://d0o3nt85ac67i" path="res://addons/sentry/user_feedback/logo.svg" id="2"]
+
+[node name="UserFeedbackForm" type="PanelContainer" unique_id=850078721]
+offset_right = 376.0
+offset_bottom = 327.0
+script = ExtResource("1")
+
+[node name="MarginContainer" type="MarginContainer" parent="." unique_id=1479099078]
+layout_mode = 2
+size_flags_horizontal = 3
+theme_override_constants/margin_left = 16
+theme_override_constants/margin_top = 16
+theme_override_constants/margin_right = 16
+theme_override_constants/margin_bottom = 16
+
+[node name="VBoxContainer" type="VBoxContainer" parent="MarginContainer" unique_id=786610168]
+layout_mode = 2
+theme_type_variation = &"MainBoxContainer"
+
+[node name="Title" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1463253602]
+layout_mode = 2
+
+[node name="TitleLabel" type="Label" parent="MarginContainer/VBoxContainer/Title" unique_id=1131027804]
+layout_mode = 2
+theme_type_variation = &"HeaderMedium"
+text = "Give Feedback"
+
+[node name="Logo" type="TextureRect" parent="MarginContainer/VBoxContainer/Title" unique_id=1039811379]
+unique_name_in_owner = true
+texture_filter = 3
+layout_mode = 2
+size_flags_horizontal = 10
+texture = ExtResource("2")
+expand_mode = 3
+
+[node name="MessageSection" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=961572711]
+layout_mode = 2
+size_flags_vertical = 3
+
+[node name="HBoxContainer" type="HBoxContainer" parent="MarginContainer/VBoxContainer/MessageSection" unique_id=672351386]
+layout_mode = 2
+
+[node name="MessageLabel" type="Label" parent="MarginContainer/VBoxContainer/MessageSection/HBoxContainer" unique_id=1196968187]
+layout_mode = 2
+text = "Message"
+
+[node name="CharacterCounter" type="Label" parent="MarginContainer/VBoxContainer/MessageSection/HBoxContainer" unique_id=1496911889]
+unique_name_in_owner = true
+visible = false
+layout_mode = 2
+size_flags_horizontal = 10
+text = "0/4096"
+
+[node name="MessageEdit" type="TextEdit" parent="MarginContainer/VBoxContainer/MessageSection" unique_id=915870205]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(0, 72)
+layout_mode = 2
+size_flags_horizontal = 3
+size_flags_vertical = 3
+placeholder_text = "Tell us about your issue"
+wrap_mode = 1
+tab_input_mode = false
+caret_blink = true
+
+[node name="NameSection" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1650905798]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="NameLabel" type="Label" parent="MarginContainer/VBoxContainer/NameSection" unique_id=783690298]
+layout_mode = 2
+text = "Name"
+
+[node name="NameEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/NameSection" unique_id=669755383]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Your name (optional)"
+caret_blink = true
+
+[node name="EmailSection" type="VBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1897247243]
+unique_name_in_owner = true
+layout_mode = 2
+
+[node name="EmailLabel" type="Label" parent="MarginContainer/VBoxContainer/EmailSection" unique_id=1348448868]
+layout_mode = 2
+text = "Email"
+
+[node name="EmailEdit" type="LineEdit" parent="MarginContainer/VBoxContainer/EmailSection" unique_id=1960492574]
+unique_name_in_owner = true
+layout_mode = 2
+size_flags_horizontal = 3
+placeholder_text = "Contact email (optional)"
+caret_blink = true
+
+[node name="Spacer3" type="Control" parent="MarginContainer/VBoxContainer" unique_id=528214823]
+custom_minimum_size = Vector2(0, 6)
+layout_mode = 2
+
+[node name="Actions" type="HBoxContainer" parent="MarginContainer/VBoxContainer" unique_id=1456021566]
+layout_mode = 2
+
+[node name="CancelButton" type="Button" parent="MarginContainer/VBoxContainer/Actions" unique_id=692786860]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+text = "Cancel"
+
+[node name="SubmitButton" type="Button" parent="MarginContainer/VBoxContainer/Actions" unique_id=1545694592]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(100, 0)
+layout_mode = 2
+size_flags_horizontal = 6
+disabled = true
+text = "Submit"
+
+[connection signal="visibility_changed" from="." to="." method="_on_visibility_changed"]
+[connection signal="text_changed" from="MarginContainer/VBoxContainer/MessageSection/MessageEdit" to="." method="_on_message_edit_text_changed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Actions/CancelButton" to="." method="_on_cancel_button_pressed"]
+[connection signal="pressed" from="MarginContainer/VBoxContainer/Actions/SubmitButton" to="." method="_on_submit_button_pressed"]

@@ -1,0 +1,29 @@
+[remap]
+
+importer="2d_array_texture"
+type="CompressedTexture2DArray"
+uid="uid://b5fj3ncbt4vyp"
+path.s3tc="res://.godot/imported/wspruce_sil.png-1d372f37d56eaba908a6bb1c6338171c.s3tc.ctexarray"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+
+[deps]
+
+source_file="res://Assets/Terrain/Snow/impostors/wspruce_sil.png"
+dest_files=["res://.godot/imported/wspruce_sil.png-1d372f37d56eaba908a6bb1c6338171c.s3tc.ctexarray"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=false
+compress/lossy_quality=1.0
+compress/uastc_level=2
+compress/rdo_quality_loss=0
+compress/hdr_compression=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+slices/horizontal=20
+slices/vertical=1

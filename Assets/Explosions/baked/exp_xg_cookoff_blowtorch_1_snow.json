@@ -1,0 +1,108 @@
+{
+  "sheet": "exp_xg_cookoff_blowtorch_1_snow.png",
+  "cols": 13,
+  "rows": 12,
+  "frames": 156,
+  "ease": 1.0,
+  "duration": 6.5,
+  "source": "JangaFX EmberGen, delivered exp_xg_cookoff_blowtorch_1_snow, packed by tools/embergen.py",
+  "anchor": "center",
+  "premultiplied": true,
+  "keyed": "none -- rendered alpha",
+  "argv": "_source/explosions/embergen/exp_xg_cookoff_blowtorch_1_snow_20260928-183255/sheet_16x13_1024px.png --name exp_xg_cookoff_blowtorch_1_snow --cell 224 --regrid 11 8 --top-feather 0.05 --companion-scale 0.5 --duration 7.60 --shadow-list _source/explosions/embergen/exp_xg_cookoff_blowtorch_1_snow_20260928-183255/shadow_frames.json --shadow-json _source/explosions/explogen/exp_xg_cookoff_blowtorch_1_snow/exp_xg_cookoff_blowtorch_1_snow_shadow.json --depth-list _source/explosions/embergen/exp_xg_cookoff_blowtorch_1_snow_20260928-183255/depth_frames.json --ground-list _source/explosions/embergen/exp_xg_cookoff_blowtorch_1_snow_20260928-183255/ground_frames.json --origin 0.500000 0.933935 --ortho-w 30.5873 --depth-scale 512 --depth-offset -64 --cell 640 --cell-crop 0.42 --regrid 13 12 --duration 6.5 --auto-trim 0",
+  "cell_aspect": 0.42031,
+  "pack_px": 1024,
+  "ortho_w": 30.5873,
+  "origin": [
+    0.4814,
+    0.06607
+  ],
+  "thumb_cell": 77,
+  "content": [
+    0.1673,
+    0.0875,
+    0.8104,
+    0.8938
+  ],
+  "deck": 0.0875,
+  "base": [
+    0.1034,
+    0.1047,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1059,
+    0.1094,
+    0.1381,
+    0.2847,
+    0.3809,
+    0.4616,
+    0.5112,
+    0.6138,
+    0.6734,
+    0.6734,
+    0.6734
+  ],
+  "centroid": 0.3985,
+  "late_color": [
+    0.9743,
+    0.5657,
+    0.179
+  ],
+  "upright": false,
+  "camera_pitch": -35.264,
+  "seat_follow": 0.0,
+  "letterboxed": false,
+  "flow_scale": 0.0615902878344059,
+  "relief": 2.2,
+  "sphere": 1.15,
+  "data_sheet": "exp_xg_cookoff_blowtorch_1_snow_data.png",
+  "flow_sheet": "exp_xg_cookoff_blowtorch_1_snow_flow.png",
+  "source_frames": 156,
+  "ground_sheet": "exp_xg_cookoff_blowtorch_1_snow_ground.png",
+  "ground_cell_px": [
+    256,
+    107
+  ],
+  "shadow_rect": [
+    -7.5178,
+    -20.5454,
+    58.7027,
+    7.0465
+  ],
+  "shadow_sun": [
+    -0.84139,
+    0.47869,
+    0.25083
+  ],
+  "depth_sheet": "exp_xg_cookoff_blowtorch_1_snow_depth.png",
+  "depth_range": [
+    -17.2037,
+    -0.5141
+  ],
+  "depth_cell_px": [
+    134,
+    320
+  ],
+  "foot_color": [
+    1.0,
+    0.7288,
+    0.4144
+  ]
+}

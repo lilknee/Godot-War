@@ -1,0 +1,128 @@
+GDRE Tools v2.7.4
+Windows 10.0.26300, headless
+Opening directory: C:/Users/Administrator/bma_workspaces/DefiladeRecovery/raw
+Loaded 6945 imported files
+Detected Engine Version: 4.5.0
+Detected Bytecode Revision: 4.5.0-stable (ebc36a7)
+Successfully loaded PCK!
+Version: 4.5.0
+Extracted 15061 files, no errors detected!
+Recreating plugin configs...
+ERROR: Failed to find gdextension libraries for plugin res://addons/godotsteam/godotsteam.gdextension
+ERROR: Failed to find gdextension libraries for plugin res://addons/sentry/sentry.gdextension
+   at: GDExtensionExporter::export_resource (modules\gdsdecomp\exporters\gdextension_exporter.cpp:195)
+   at: GDExtensionExporter::export_resource (modules\gdsdecomp\exporters\gdextension_exporter.cpp:195)
+Saved project config.
+
+
+********************************EXPORT REPORT********************************
+
+Totals:                                 
+Decompiled scripts:                     1514
+Scripts not decompiled:                 0
+Imported resources for export session:  6945
+Successfully converted:                 6943
+Lossy:                                  2956
+Rewrote metadata:                       5329
+Non-importable conversions:             84
+Not converted:                          0
+Failed conversions:                     2
+-------------
+
+------
+
+The following files were converted and saved to a non-original path, but did not have their import data rewritten.
+These files will not be re-imported when loading the project.
+res://.godot/imported/Swat@Jumping Over Into Combat.fbx-0b9f83707cdf21004bfdb9eb31889930.res to res://.assets/Assets/animations jump over/Swat@Jumping Over Into Combat.glb
+res://.godot/imported/Swat@Running Slide.fbx-851fb0d270ee5f3053c3d9993361024b.res to res://.assets/Assets/animations jump over/Swat@Running Slide.glb
+res://.godot/imported/Swat@Vault Over Box.fbx-9228a142becdf1853f3c4715e6958c36.res to res://.assets/Assets/animations jump over/Swat@Vault Over Box.glb
+res://.godot/imported/Ducking.fbx-baaacc0884b3dc6f2bae8e3aadd4e20d.res to res://.assets/Assets/bomb shock/flinch/Ducking.glb
+res://.godot/imported/Stand Up.fbx-51183992613178f2595d87cabd43854d.res to res://.assets/Assets/bomb shock/standing/Stand Up.glb
+res://.godot/imported/Standing Up.fbx-5bc5ef2da5f27184cd572ce3e841d634.res to res://.assets/Assets/bomb shock/standing/Standing Up.glb
+res://.godot/imported/Taking Cover.fbx-ecdf448ef5e65c3c0a227efff82186a4.res to res://.assets/Assets/cover/Taking Cover.glb
+res://.godot/imported/Crouch Walk Strafe Right.fbx-86a70ffb64b45c8a93487e0dd5e75f64.res to res://.assets/Assets/crouch/Crouch Walk Strafe Right.glb
+res://.godot/imported/Firing Rifle.fbx-9fe04e9b2cadda8c8e8844c3522ecdd4.res to res://.assets/Assets/crouch/Firing Rifle.glb
+res://.godot/imported/Strafe Right.fbx-d22f09badc1c8dee44725feb0579ea73.res to res://.assets/Assets/crouch/Strafe Right.glb
+res://.godot/imported/Strafing.fbx-fff2c93ad1d8cffcdac71bdb700417a0.res to res://.assets/Assets/crouch/Strafing.glb
+res://.godot/imported/Walk Crouching Backward.fbx-0b4be419b1b374927ae4c70abe455ad0.res to res://.assets/Assets/crouch/Walk Crouching Backward.glb
+res://.godot/imported/Walk Crouching Forward Left.fbx-9b2e83b5a5f4a37305c1404ebc77cea9.res to res://.assets/Assets/crouch/Walk Crouching Forward Left.glb
+res://.godot/imported/Walk Crouching Forward Right.fbx-9f4fe1ce8228ef5db38bcd62592a7c1b.res to res://.assets/Assets/crouch/Walk Crouching Forward Right.glb
+res://.godot/imported/Walk Crouching Right.fbx-55dd4d8739d14f55dcd4ab384d335830.res to res://.assets/Assets/crouch/Walk Crouching Right.glb
+res://.godot/imported/Kicking.fbx-4d4568f52761e4c4171d0b6378b69975.res to res://.assets/Assets/door_kick/Kicking.glb
+res://.godot/imported/Hit Reaction (1).fbx-7678359c9adbdc86ab03f5f738a104b0.res to res://.assets/Assets/Fighting animations/Hit/Hit Reaction (1).glb
+res://.godot/imported/Hit Reaction.fbx-355f9d534b4e7b80d341d2a7715c40f5.res to res://.assets/Assets/Fighting animations/Hit/Hit Reaction.glb
+res://.godot/imported/Knee Jab.fbx-8d56c25cd6292b2f5507e3f0a090bd8b.res to res://.assets/Assets/Fighting animations/Knee Jab.glb
+res://.godot/imported/Quad Punch.fbx-f71410bd4e7ca0398ad4f11d9382fe2a.res to res://.assets/Assets/Fighting animations/Quad Punch.glb
+res://.godot/imported/Smash.fbx-75ae46d853dd162cda305573ad377d66.res to res://.assets/Assets/Fighting animations/Smash.glb
+res://.godot/imported/Stabbing.fbx-c028a796ab3f5fb68c0505d6071a5c3d.res to res://.assets/Assets/Fighting animations/Stabbing.glb
+res://.godot/imported/Standing Melee Attack Backhand.fbx-ff93d151ec90af5a1ea2252d10bba057.res to res://.assets/Assets/Fighting animations/Standing Melee Attack Backhand.glb
+res://.godot/imported/Standing Melee Combo Attack Ver. 1.fbx-090a86ecdf320726e27bf810ace9ffd0.res to res://.assets/Assets/Fighting animations/Standing Melee Combo Attack Ver. 1.glb
+res://.godot/imported/Uppercut Jab.fbx-716cdb41d5470d48428529d327419c64.res to res://.assets/Assets/Fighting animations/Uppercut Jab.glb
+res://.godot/imported/Administering Cpr.fbx-19bf19fdaa5bec02f88ec1ef9a43d3fb.res to res://.assets/Assets/healing system new/Administering Cpr.glb
+res://.godot/imported/Pull Heavy Object Start.fbx-ca9945acb30de84b1596d9675650a541.res to res://.assets/Assets/healing system new/Pull Heavy Object Start.glb
+res://.godot/imported/Pull Heavy Object.fbx-bb358f67ce73037f6ce705572792e0b5.res to res://.assets/Assets/healing system new/Pull Heavy Object.glb
+res://.godot/imported/CoverRifleAnimsetAdditionals.fbx-6a3b91e2d603d9a5adcf6e1c2f086ecf.res to res://.assets/Assets/kubold_cover/CoverRifleAnimsetAdditionals.glb
+res://.godot/imported/CoverRifleAnimsetPro.fbx-2cdba2f96bbb0ff4e46ac56f59afca09.res to res://.assets/Assets/kubold_cover/CoverRifleAnimsetPro.glb
+res://.godot/imported/Goalkeeper Diving Save.fbx-66db58bf03c36331fb92698d46d2417b.res to res://.assets/Assets/New animations/Grenade near by/Goalkeeper Diving Save.glb
+res://.godot/imported/Sprinting Forward Roll.fbx-2f3528951850bbcca4775029eb824a9b.res to res://.assets/Assets/New animations/Grenade near by/Sprinting Forward Roll.glb
+res://.godot/imported/Stand To Roll.fbx-177c4fb9a0c81222e2ef9cf3ad45259f.res to res://.assets/Assets/New animations/Grenade near by/Stand To Roll.glb
+res://.godot/imported/Grenade Throw.fbx-fe6f433367b5ba36d5e56b1245a4d820.res to res://.assets/Assets/New animations/Grenade throw/Grenade Throw.glb
+res://.godot/imported/Run And Throw Grenade.fbx-7a40d81daeb669b7696119f2c7b25333.res to res://.assets/Assets/New animations/Grenade throw/Run And Throw Grenade.glb
+res://.godot/imported/Throw Grenade.fbx-fe03e3efeb6748983b67dc85a9f6beab.res to res://.assets/Assets/New animations/Grenade throw/Throw Grenade.glb
+res://.godot/imported/Happy Idle.fbx-f2d598a1f96465b10cef2bc76df25bc3.res to res://.assets/Assets/New animations/Idle/Happy Idle.glb
+res://.godot/imported/Idle.fbx-30db70d6dad27dedf7cd741edf86b9bd.res to res://.assets/Assets/New animations/Idle/Idle.glb
+res://.godot/imported/Sad Idle.fbx-c48378dabfb82069f5ec6514471aa1fa.res to res://.assets/Assets/New animations/Idle/Sad Idle.glb
+res://.godot/imported/Change Direction.fbx-efcc02f53f49d4d90ab72c8b9311eca8.res to res://.assets/Assets/New animations/Run animations/Change Direction.glb
+res://.godot/imported/Crouched Run.fbx-ed835206969deb5c3156931a94a5c90a.res to res://.assets/Assets/New animations/Run animations/Crouched Run.glb
+res://.godot/imported/Fast Run.fbx-5a022dac65614fb84afd6e95df4b2ad6.res to res://.assets/Assets/New animations/Run animations/Fast Run.glb
+res://.godot/imported/Firing Rifle.fbx-7e242a4f261f95085fb9b01e15810c9d.res to res://.assets/Assets/New animations/Run animations/Firing Rifle.glb
+res://.godot/imported/Rifle Run.fbx-4084eaef5b4005ea398e455ab5f5be1e.res to res://.assets/Assets/New animations/Run animations/Rifle Run.glb
+res://.godot/imported/Running.fbx-1ae173c287394f8da2529f5097448d45.res to res://.assets/Assets/New animations/Run animations/Running.glb
+res://.godot/imported/Standard Run.fbx-4ba89fea000c39c0fd6a22bcdb04321a.res to res://.assets/Assets/New animations/Run animations/Standard Run.glb
+res://.godot/imported/Injured Idle.fbx-ed06bdafa83d479bbdacebd638858242.res to res://.assets/Assets/New animations/When shot run like this/Injured Idle.glb
+res://.godot/imported/Injured Run Backwards.fbx-ac85cbb2f5d4919cd264ef5f3a213f8b.res to res://.assets/Assets/New animations/When shot run like this/Injured Run Backwards.glb
+res://.godot/imported/Injured Run.fbx-bc719606eab2f28b5d867bf214900db8.res to res://.assets/Assets/New animations/When shot run like this/Injured Run.glb
+res://.godot/imported/Injured Walk Backwards.fbx-95da21b8092bf59386689f9fe80d41c7.res to res://.assets/Assets/New animations/When shot run like this/Injured Walk Backwards.glb
+res://.godot/imported/Injured Walk.fbx-688080efbfe95d329f9989a7fe821ac0.res to res://.assets/Assets/New animations/When shot run like this/Injured Walk.glb
+res://.godot/imported/Swat.fbx-e1fdcccb9bb62be0d6c6c44f129a0457.scn to res://.assets/Assets/New soldier/Swat.glb
+res://.godot/imported/Crawl Backwards In Prone.fbx-8b9493d45212a51b90fc6c5eb8c2ea24.res to res://.assets/Assets/prone/Crawl Backwards In Prone.glb
+res://.godot/imported/Crouch To Prone.fbx-525df11f635ba64e6cd9179eac059f22.res to res://.assets/Assets/prone/Crouch To Prone.glb
+res://.godot/imported/Moving Backward In Prone Position.fbx-cdf0e745aee41c336b3d1e96213a078b.res to res://.assets/Assets/prone/Moving Backward In Prone Position.glb
+res://.godot/imported/Prone Backwards Start.fbx-95cef3df1eff0f7cbebb27c5342fa2b5.res to res://.assets/Assets/prone/Prone Backwards Start.glb
+res://.godot/imported/Prone Backwards Stop.fbx-b52a645d205fcd324cdb1538009ef519.res to res://.assets/Assets/prone/Prone Backwards Stop.glb
+res://.godot/imported/Prone Firing Rifle Heavy.fbx-c9f6e9f7fc6d2d24066235f091f7a815.res to res://.assets/Assets/prone/Prone Firing Rifle Heavy.glb
+res://.godot/imported/Prone Firing Rifle.fbx-0efcc86fa04714f5835dc74659a93ce4.res to res://.assets/Assets/prone/Prone Firing Rifle.glb
+res://.godot/imported/Prone Forward Stop.fbx-d0c94ca21fb4b8d53f623ad78539c61d.res to res://.assets/Assets/prone/Prone Forward Stop.glb
+res://.godot/imported/Prone Forward.fbx-d6749baa128d005e4e88e55dae78f836.res to res://.assets/Assets/prone/Prone Forward.glb
+res://.godot/imported/Prone Idle.fbx-068f2281f25163abfde71b3f6d62e43e.res to res://.assets/Assets/prone/Prone Idle.glb
+res://.godot/imported/Prone Left Shuffle.fbx-6d7e0ae4e951006cbfeae46f95474d51.res to res://.assets/Assets/prone/Prone Left Shuffle.glb
+res://.godot/imported/Prone Left Turn.fbx-e4907cb1d7e7025a93e9a3d4359ee3af.res to res://.assets/Assets/prone/Prone Left Turn.glb
+res://.godot/imported/Prone Reloading.fbx-fae256eb76aa90c7540039a24fef8389.res to res://.assets/Assets/prone/Prone Reloading.glb
+res://.godot/imported/Prone Right Shuffle.fbx-2c13b3a1d508e0411a62926abe658c1d.res to res://.assets/Assets/prone/Prone Right Shuffle.glb
+res://.godot/imported/Prone Right Turn.fbx-62bfe96a04bc5c13645c7d53cb1e4f4c.res to res://.assets/Assets/prone/Prone Right Turn.glb
+res://.godot/imported/Prone Roll Fast.fbx-5c6f2e5c0567afcf277fe3e958f9335a.res to res://.assets/Assets/prone/Prone Roll Fast.glb
+res://.godot/imported/Prone Roll Slow.fbx-a0e2b332bedd74ae89bfdf086720017d.res to res://.assets/Assets/prone/Prone Roll Slow.glb
+res://.godot/imported/Prone Throw Grenade.fbx-bc04564cf78b24512e565362b2c6b950.res to res://.assets/Assets/prone/Prone Throw Grenade.glb
+res://.godot/imported/Prone To Crouch.fbx-7cd5a29b6aae83c781f8a27c043a5e90.res to res://.assets/Assets/prone/Prone To Crouch.glb
+res://.godot/imported/Rifle Kneel To Prone.fbx-893f88026fa6577348d316d2b87f648f.res to res://.assets/Assets/prone/Rifle Kneel To Prone.glb
+res://.godot/imported/Rifle Prone Hit Reaction.fbx-1b4edd115e2b45ea041ed0e917a9312d.res to res://.assets/Assets/prone/Rifle Prone Hit Reaction.glb
+res://.godot/imported/Rifle Prone To Kneel.fbx-b12103f5629c3b0e9ba12cd6ea552104.res to res://.assets/Assets/prone/Rifle Prone To Kneel.glb
+res://.godot/imported/Pulling A Rope.fbx-fb0eaf06fc398e71b38882a6371c3d80.res to res://.assets/Assets/rope/Pulling A Rope.glb
+res://.godot/imported/Throw Object.fbx-b3ff50915f049cf2156e0472b4ba3b25.res to res://.assets/Assets/rope/Throw Object.glb
+res://.godot/imported/Firing Rifle (1).fbx-44e0e7b2ab6371624ff15a9db6c35c24.res to res://.assets/Assets/surrender system animations/surrender system/Firing Rifle (1).glb
+res://.godot/imported/Praying.fbx-8380b499a0eaf5f10e7c5d24c5bfd078.res to res://.assets/Assets/surrender system animations/surrender system/Praying.glb
+res://.godot/imported/Rifle Aiming Idle.fbx-ea6897b9fd254c292964dd75a60fa7e6.res to res://.assets/Assets/surrender system animations/surrender system/Rifle Aiming Idle.glb
+res://.godot/imported/Victory.fbx-f99d320cb2b584bac3d885fba52ce901.res to res://.assets/Assets/surrender system animations/surrender system/Victory.glb
+res://.godot/imported/Climbing.fbx-d7cfe94e04f19c07d50dbd415f4f390d.res to res://.assets/Assets/vehicles jump animations/Climbing.glb
+res://.godot/imported/Jumping Down (1).fbx-e6be9d4c4c2295d2aad3fb99da2e6446.res to res://.assets/Assets/vehicles jump animations/Jumping Down (1).glb
+res://.godot/imported/Jumping Down (2).fbx-30823b8f1dc37ad66ffb2c9189115391.res to res://.assets/Assets/vehicles jump animations/Jumping Down (2).glb
+res://.godot/imported/Jumping Down.fbx-d58c7009524fcb84d4c67a7976e08b01.res to res://.assets/Assets/vehicles jump animations/Jumping Down.glb
+
+
+------------------------------------------------------------------------------------
+
+Use Godot editor version 4.5.0 to edit the project.
+
+*******************************************************************************
+
+Recovery finished in 02m30s

@@ -1,0 +1,210 @@
+{
+ "what": "THE ROOM LOOKS (RoomLooks, panel_block.gdshaderinc rooms_*): a panel block's papers, paints, floors and furniture for the storey looked into, as details about a mean the room's own paint rides",
+ "baked_by": "tools/bake_room_looks.py",
+ "licence": "the grain from Poly Haven scans, CC0 1.0: https://polyhaven.com/license; the patterns drawn by the bake",
+ "size": 1024,
+ "metres": 2.0,
+ "mean": 0.5,
+ "layers": {
+  "parquet": 0,
+  "boards": 1,
+  "lino": 2,
+  "lino_print": 3,
+  "tile": 4,
+  "terrazzo": 5,
+  "concrete": 6,
+  "cement": 7,
+  "stripe": 8,
+  "lattice": 9,
+  "floral": 10,
+  "geo": 11,
+  "paint": 12,
+  "wall_tile": 13,
+  "veneer": 14,
+  "fabric": 15
+ },
+ "stats": {
+  "parquet": {
+   "spread": 0.1345,
+   "raw_spread": 0.1531,
+   "mean": [
+    0.5,
+    0.5,
+    0.4999
+   ]
+  },
+  "boards": {
+   "spread": 0.105,
+   "raw_spread": 0.0788,
+   "mean": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "lino": {
+   "spread": 0.065,
+   "raw_spread": 0.0432,
+   "mean": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "lino_print": {
+   "spread": 0.105,
+   "raw_spread": 0.0513,
+   "mean": [
+    0.5001,
+    0.4999,
+    0.4999
+   ]
+  },
+  "tile": {
+   "spread": 0.1,
+   "raw_spread": 0.0685,
+   "mean": [
+    0.499,
+    0.5018,
+    0.5004
+   ]
+  },
+  "terrazzo": {
+   "spread": 0.085,
+   "raw_spread": 0.0832,
+   "mean": [
+    0.5,
+    0.5,
+    0.5
+   ]
+  },
+  "concrete": {
+   "spread": 0.095,
+   "raw_spread": 0.2686,
+   "mean": [
+    0.5001,
+    0.4999,
+    0.4998
+   ]
+  },
+  "cement": {
+   "spread": 0.105,
+   "raw_spread": 0.0541,
+   "mean": [
+    0.4999,
+    0.4999,
+    0.4999
+   ]
+  },
+  "stripe": {
+   "spread": 0.08,
+   "raw_spread": 0.0355,
+   "mean": [
+    0.5024,
+    0.503,
+    0.4972
+   ]
+  },
+  "lattice": {
+   "spread": 0.085,
+   "raw_spread": 0.0404,
+   "mean": [
+    0.4977,
+    0.4982,
+    0.4983
+   ]
+  },
+  "floral": {
+   "spread": 0.105,
+   "raw_spread": 0.0438,
+   "mean": [
+    0.4985,
+    0.5006,
+    0.5004
+   ]
+  },
+  "geo": {
+   "spread": 0.085,
+   "raw_spread": 0.0209,
+   "mean": [
+    0.4999,
+    0.4999,
+    0.4999
+   ]
+  },
+  "paint": {
+   "spread": 0.05,
+   "raw_spread": 0.0286,
+   "mean": [
+    0.5001,
+    0.5001,
+    0.5001
+   ]
+  },
+  "wall_tile": {
+   "spread": 0.09,
+   "raw_spread": 0.0536,
+   "mean": [
+    0.5008,
+    0.5008,
+    0.5008
+   ]
+  },
+  "veneer": {
+   "spread": 0.1391,
+   "raw_spread": 0.3284,
+   "mean": [
+    0.5,
+    0.4999,
+    0.4999
+   ]
+  },
+  "fabric": {
+   "spread": 0.09,
+   "raw_spread": 0.0213,
+   "mean": [
+    0.4984,
+    0.5033,
+    0.5003
+   ]
+  }
+ },
+ "sources": [
+  {
+   "asset": "rough_pine_door",
+   "by": "Dimitrios Savva",
+   "on": "the parquet's blocks and the furniture's veneer: pine grain",
+   "url": "https://polyhaven.com/a/rough_pine_door"
+  },
+  {
+   "asset": "old_planks_02",
+   "by": "Rob Tuytel",
+   "on": "the parquet's darker blocks, the painted boards' grain under their paint",
+   "url": "https://polyhaven.com/a/old_planks_02"
+  },
+  {
+   "asset": "clay_floor_001",
+   "by": "Dimitrios Savva, Rico Cilliers",
+   "on": "the lino's mottle, the desert cement tiles' body, the paint's unevenness",
+   "url": "https://polyhaven.com/a/clay_floor_001"
+  },
+  {
+   "asset": "granite_tile_04",
+   "by": "Amal Kumar",
+   "on": "the terrazzo's stone grain",
+   "url": "https://polyhaven.com/a/granite_tile_04"
+  },
+  {
+   "asset": "concrete_floor_damaged_01",
+   "by": "Rob Tuytel",
+   "on": "a bare screed: its stains and worn patches",
+   "url": "https://polyhaven.com/a/concrete_floor_damaged_01"
+  },
+  {
+   "asset": "preconcrete_wall_001",
+   "by": "Dimitrios Savva, Rico Cilliers",
+   "on": "hairline cracks in a painted wall (its lines only)",
+   "url": "https://polyhaven.com/a/preconcrete_wall_001"
+  }
+ ]
+}

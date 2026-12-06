@@ -1,0 +1,814 @@
+{
+ "accents": {
+  "bigrev": [
+   "bigrev_0.wav"
+  ],
+  "brake": [
+   "brake_0.wav",
+   "brake_1.wav",
+   "brake_2.wav",
+   "brake_3.wav"
+  ],
+  "clank": [
+   "clank_0.wav",
+   "clank_1.wav",
+   "clank_2.wav",
+   "clank_3.wav",
+   "clank_4.wav",
+   "clank_5.wav",
+   "clank_6.wav",
+   "clank_7.wav",
+   "clank_8.wav",
+   "clank_9.wav",
+   "clank_10.wav",
+   "clank_11.wav",
+   "clank_12.wav",
+   "clank_13.wav",
+   "clank_14.wav",
+   "clank_15.wav"
+  ],
+  "farclank": [
+   "farclank_0.wav",
+   "farclank_1.wav",
+   "farclank_2.wav",
+   "farclank_3.wav",
+   "farclank_4.wav"
+  ],
+  "farsqueal": [
+   "farsqueal_0.wav",
+   "farsqueal_1.wav",
+   "farsqueal_2.wav",
+   "farsqueal_3.wav"
+  ],
+  "rev": [
+   "rev_0.wav",
+   "rev_1.wav",
+   "rev_2.wav",
+   "rev_3.wav",
+   "rev_4.wav",
+   "rev_5.wav",
+   "rev_6.wav",
+   "rev_7.wav",
+   "rev_8.wav",
+   "rev_9.wav",
+   "rev_10.wav"
+  ],
+  "shutdown": [
+   "shutdown_0.wav"
+  ],
+  "squeal": [
+   "squeal_0.wav",
+   "squeal_1.wav",
+   "squeal_2.wav",
+   "squeal_3.wav",
+   "squeal_4.wav",
+   "squeal_5.wav",
+   "squeal_6.wav",
+   "squeal_7.wav",
+   "squeal_8.wav",
+   "squeal_9.wav",
+   "squeal_10.wav",
+   "squeal_11.wav",
+   "squeal_12.wav",
+   "squeal_13.wav",
+   "squeal_14.wav"
+  ],
+  "start": [
+   "start_0.wav",
+   "start_1.wav"
+  ],
+  "turret": [
+   "turret_0.wav",
+   "turret_1.wav"
+  ]
+ },
+ "loops": {
+  "crawl": [
+   "crawl_0.wav",
+   "crawl_1.wav",
+   "crawl_2.wav"
+  ],
+  "drive": [
+   "drive_0.wav",
+   "drive_1.wav",
+   "drive_2.wav",
+   "drive_3.wav"
+  ],
+  "engine": [
+   "engine_0.wav",
+   "engine_1.wav",
+   "engine_2.wav",
+   "engine_3.wav",
+   "engine_4.wav",
+   "engine_5.wav",
+   "engine_6.wav",
+   "engine_7.wav",
+   "engine_8.wav",
+   "engine_9.wav"
+  ],
+  "far": [
+   "far_0.wav",
+   "far_1.wav",
+   "far_2.wav",
+   "far_3.wav",
+   "far_4.wav",
+   "far_5.wav",
+   "far_6.wav",
+   "far_7.wav"
+  ],
+  "fastidle": [
+   "fastidle_0.wav",
+   "fastidle_1.wav",
+   "fastidle_2.wav"
+  ],
+  "idle": [
+   "idle_0.wav",
+   "idle_1.wav",
+   "idle_2.wav",
+   "idle_3.wav",
+   "idle_4.wav",
+   "idle_5.wav",
+   "idle_6.wav",
+   "idle_7.wav",
+   "idle_8.wav",
+   "idle_9.wav",
+   "idle_10.wav",
+   "idle_11.wav",
+   "idle_12.wav",
+   "idle_13.wav",
+   "idle_14.wav",
+   "idle_15.wav"
+  ],
+  "tracks": [
+   "tracks_0.wav",
+   "tracks_1.wav",
+   "tracks_2.wav",
+   "tracks_3.wav",
+   "tracks_4.wav",
+   "tracks_5.wav",
+   "tracks_6.wav",
+   "tracks_7.wav",
+   "tracks_8.wav",
+   "tracks_9.wav",
+   "tracks_10.wav",
+   "tracks_11.wav",
+   "tracks_12.wav"
+  ],
+  "truck": [
+   "truck_0.wav",
+   "truck_1.wav",
+   "truck_2.wav",
+   "truck_3.wav",
+   "truck_4.wav",
+   "truck_5.wav",
+   "truck_6.wav",
+   "truck_7.wav"
+  ],
+  "truckfar": [
+   "truckfar_0.wav",
+   "truckfar_1.wav",
+   "truckfar_2.wav",
+   "truckfar_3.wav"
+  ]
+ },
+ "src": {
+  "bigrev_0.wav": [
+   "manouvre_slow_out_of_hanger_engine_revs_25199",
+   52.3,
+   61.4
+  ],
+  "brake_0.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_front_facing_forward_pers_long_25185",
+   149.6,
+   154.4
+  ],
+  "brake_1.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_001_25187",
+   95.0,
+   97.4
+  ],
+  "brake_2.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_002_25188",
+   49.9,
+   53.6
+  ],
+  "brake_3.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_001_25187",
+   92.4,
+   94.8
+  ],
+  "clank_0.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_front_facing_forward_pers_long_25185",
+   135.03,
+   135.6
+  ],
+  "clank_1.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_front_facing_forward_pers_long_25185",
+   153.0,
+   153.6
+  ],
+  "clank_10.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   6.57,
+   7.1
+  ],
+  "clank_11.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   11.34,
+   11.9
+  ],
+  "clank_12.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   14.54,
+   15.1
+  ],
+  "clank_13.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   52.98,
+   53.55
+  ],
+  "clank_14.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   55.3,
+   55.9
+  ],
+  "clank_15.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   68.1,
+   68.7
+  ],
+  "clank_2.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_front_facing_forward_pers_long_25185",
+   158.83,
+   159.4
+  ],
+  "clank_3.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_front_facing_forward_pers_long_25185",
+   155.93,
+   156.5
+  ],
+  "clank_4.wav": [
+   "manouvre_slow_out_of_hanger_engine_revs_25199",
+   20.28,
+   20.85
+  ],
+  "clank_5.wav": [
+   "manouvre_slow_out_of_hanger_engine_revs_25199",
+   26.53,
+   27.1
+  ],
+  "clank_6.wav": [
+   "manouvre_slow_out_of_hanger_engine_revs_25199",
+   22.69,
+   23.25
+  ],
+  "clank_7.wav": [
+   "manouvre_slow_out_of_hanger_engine_revs_25199",
+   35.53,
+   36.1
+  ],
+  "clank_8.wav": [
+   "manouvre_slow_out_of_hanger_engine_revs_25199",
+   49.78,
+   50.35
+  ],
+  "clank_9.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   0.53,
+   1.1
+  ],
+  "crawl_0.wav": [
+   "manouvre_slow_out_of_hanger_engine_revs_25199",
+   11,
+   22.89
+  ],
+  "crawl_1.wav": [
+   "manouvre_slow_out_of_hanger_engine_revs_25199",
+   24,
+   35.98
+  ],
+  "crawl_2.wav": [
+   "manouvre_slow_out_of_hanger_engine_revs_25199",
+   37,
+   49.24
+  ],
+  "drive_0.wav": [
+   "drive_med_speed_ext_25190",
+   1.5,
+   15.35
+  ],
+  "drive_1.wav": [
+   "drive_med_speed_ext_25190",
+   16,
+   29.96
+  ],
+  "drive_2.wav": [
+   "drive_med_speed_ext_25190",
+   31,
+   44.98
+  ],
+  "drive_3.wav": [
+   "drive_med_speed_ext_25190",
+   39,
+   52.66
+  ],
+  "engine_0.wav": [
+   "drive_across_field_onboard_ext_above_eng_rear_pers_25182",
+   76,
+   87.83
+  ],
+  "engine_1.wav": [
+   "drive_across_field_onboard_ext_above_eng_rear_pers_25182",
+   120,
+   132.05
+  ],
+  "engine_2.wav": [
+   "drive_across_field_onboard_ext_above_eng_rear_pers_25182",
+   140,
+   152.21
+  ],
+  "engine_3.wav": [
+   "drive_across_field_onboard_ext_above_eng_rear_pers_25182",
+   188,
+   199.83
+  ],
+  "engine_4.wav": [
+   "drive_across_field_onboard_ext_above_eng_rear_pers_25182",
+   206,
+   217.89
+  ],
+  "engine_5.wav": [
+   "drive_across_field_onboard_ext_above_eng_rear_pers_25182",
+   248,
+   259.86
+  ],
+  "engine_6.wav": [
+   "drive_across_field_onboard_ext_above_eng_rear_pers_25182",
+   262,
+   274.23
+  ],
+  "engine_7.wav": [
+   "drive_across_field_onboard_ext_above_eng_rear_pers_25182",
+   300,
+   312.19
+  ],
+  "engine_8.wav": [
+   "drive_across_field_onboard_ext_engine_close_revs_25183",
+   38,
+   50.24
+  ],
+  "engine_9.wav": [
+   "drive_across_field_onboard_ext_engine_close_revs_25183",
+   52,
+   62.21
+  ],
+  "far_0.wav": [
+   "manouvre_distance_25198",
+   3.5,
+   17.57
+  ],
+  "far_1.wav": [
+   "manouvre_distance_25198",
+   14,
+   27.68
+  ],
+  "far_2.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   1,
+   14.94
+  ],
+  "far_3.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   15,
+   29.03
+  ],
+  "far_4.wav": [
+   "approach_pass_by_close_25179",
+   2.5,
+   14.63
+  ],
+  "far_5.wav": [
+   "approach_pass_by_close_25179",
+   41,
+   52.85
+  ],
+  "far_6.wav": [
+   "pass_by_close_002_25201",
+   0.5,
+   12.62
+  ],
+  "far_7.wav": [
+   "pass_by_close_revs_25202",
+   3,
+   17.09
+  ],
+  "farclank_0.wav": [
+   "pass_by_close_002_25201",
+   2.4,
+   3.0
+  ],
+  "farclank_1.wav": [
+   "pass_by_close_002_25201",
+   5.86,
+   6.45
+  ],
+  "farclank_2.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   8.54,
+   9.15
+  ],
+  "farclank_3.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   6.23,
+   6.8
+  ],
+  "farclank_4.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   10.55,
+   11.15
+  ],
+  "farsqueal_0.wav": [
+   "manouvre_distance_25198",
+   6.6,
+   9.1
+  ],
+  "farsqueal_1.wav": [
+   "manouvre_distance_25198",
+   24.7,
+   27.9
+  ],
+  "farsqueal_2.wav": [
+   "manouvre_distance_25198",
+   1.8,
+   4.1
+  ],
+  "farsqueal_3.wav": [
+   "manouvre_distance_25198",
+   17.3,
+   19.2
+  ],
+  "fastidle_0.wav": [
+   "engine_start_idle_warm_up_revs_increase_onboard_ext_above_eng_pers_25194",
+   84,
+   97.96
+  ],
+  "fastidle_1.wav": [
+   "engine_start_idle_warm_up_revs_increase_onboard_ext_above_eng_pers_25194",
+   108,
+   121.81
+  ],
+  "fastidle_2.wav": [
+   "engine_start_idle_warm_up_revs_increase_onboard_ext_above_eng_pers_25194",
+   130,
+   144.03
+  ],
+  "idle_0.wav": [
+   "idle_ext_rear_25197",
+   3,
+   16.95
+  ],
+  "idle_1.wav": [
+   "idle_ext_rear_25197",
+   19,
+   33.08
+  ],
+  "idle_10.wav": [
+   "engine_idle_close_up_above_ext_25191",
+   55,
+   69.01
+  ],
+  "idle_11.wav": [
+   "engine_idle_close_up_above_ext_25191",
+   74,
+   88.11
+  ],
+  "idle_12.wav": [
+   "engine_idle_exhaust_pers_25192",
+   3,
+   17.17
+  ],
+  "idle_13.wav": [
+   "engine_idle_exhaust_pers_25192",
+   20,
+   34.0
+  ],
+  "idle_14.wav": [
+   "engine_idle_exhaust_pers_25192",
+   44,
+   57.77
+  ],
+  "idle_15.wav": [
+   "engine_idle_exhaust_pers_25192",
+   66,
+   79.97
+  ],
+  "idle_2.wav": [
+   "idle_ext_rear_25197",
+   36,
+   49.91
+  ],
+  "idle_3.wav": [
+   "idle_ext_rear_25197",
+   53,
+   66.94
+  ],
+  "idle_4.wav": [
+   "idle_ext_rear_close_to_exhaust_25196",
+   6,
+   20.08
+  ],
+  "idle_5.wav": [
+   "idle_ext_rear_close_to_exhaust_25196",
+   28,
+   42.06
+  ],
+  "idle_6.wav": [
+   "idle_ext_rear_close_to_exhaust_25196",
+   58,
+   71.84
+  ],
+  "idle_7.wav": [
+   "idle_ext_rear_close_to_exhaust_25196",
+   92,
+   105.94
+  ],
+  "idle_8.wav": [
+   "engine_idle_close_up_above_ext_25191",
+   5,
+   18.91
+  ],
+  "idle_9.wav": [
+   "engine_idle_close_up_above_ext_25191",
+   28,
+   42.21
+  ],
+  "rev_0.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   38.9,
+   42.4
+  ],
+  "rev_1.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   42.3,
+   45.6
+  ],
+  "rev_10.wav": [
+   "drive_across_field_onboard_ext_engine_close_revs_25183",
+   16.0,
+   19.6
+  ],
+  "rev_2.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   45.4,
+   49.2
+  ],
+  "rev_3.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   51.4,
+   54.8
+  ],
+  "rev_4.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   54.6,
+   58.0
+  ],
+  "rev_5.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   57.9,
+   61.5
+  ],
+  "rev_6.wav": [
+   "pass_by_close_revs_25202",
+   36.9,
+   40.4
+  ],
+  "rev_7.wav": [
+   "pass_by_close_revs_25202",
+   40.2,
+   43.6
+  ],
+  "rev_8.wav": [
+   "pass_by_close_revs_25202",
+   43.4,
+   46.9
+  ],
+  "rev_9.wav": [
+   "drive_across_field_onboard_ext_engine_close_revs_25183",
+   8.4,
+   11.9
+  ],
+  "shutdown_0.wav": [
+   "engine_start_idle_warm_up_revs_increase_onboard_ext_above_eng_pers_25194",
+   147.2,
+   152.85
+  ],
+  "squeal_0.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   45.4,
+   46.9
+  ],
+  "squeal_1.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   6.4,
+   7.7
+  ],
+  "squeal_10.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_front_facing_forward_pers_long_25185",
+   24.5,
+   26.2
+  ],
+  "squeal_11.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_front_facing_forward_pers_long_25185",
+   43.8,
+   45.5
+  ],
+  "squeal_12.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_front_facing_forward_pers_long_25185",
+   29.1,
+   30.6
+  ],
+  "squeal_13.wav": [
+   "park_up_slowly_approach_pass_park_25235",
+   57.2,
+   59.7
+  ],
+  "squeal_14.wav": [
+   "pass_by_close_revs_25202",
+   30.3,
+   34.0
+  ],
+  "squeal_2.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   4.3,
+   5.5
+  ],
+  "squeal_3.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   12.0,
+   13.1
+  ],
+  "squeal_4.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_001_25187",
+   31.8,
+   34.1
+  ],
+  "squeal_5.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_001_25187",
+   24.7,
+   26.2
+  ],
+  "squeal_6.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_001_25187",
+   84.1,
+   85.6
+  ],
+  "squeal_7.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_002_25188",
+   51.3,
+   53.1
+  ],
+  "squeal_8.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_002_25188",
+   49.9,
+   51.6
+  ],
+  "squeal_9.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_front_facing_forward_pers_long_25185",
+   104.7,
+   106.5
+  ],
+  "start_0.wav": [
+   "engine_start_idle_warm_up_revs_increase_onboard_ext_above_eng_pers_25194",
+   0.0,
+   6.8
+  ],
+  "start_1.wav": [
+   "engine_start_idle_warm_up_revs_increase_onboard_ext_above_eng_pers_25194",
+   0.85,
+   6.8
+  ],
+  "tracks_0.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   46,
+   57.81
+  ],
+  "tracks_1.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   60,
+   71.95
+  ],
+  "tracks_10.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_002_25188",
+   2,
+   14.01
+  ],
+  "tracks_11.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_002_25188",
+   18,
+   30.13
+  ],
+  "tracks_12.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_002_25188",
+   32,
+   43.84
+  ],
+  "tracks_2.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   92,
+   103.83
+  ],
+  "tracks_3.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   118,
+   129.99
+  ],
+  "tracks_4.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   150,
+   162.14
+  ],
+  "tracks_5.wav": [
+   "drive_across_field_onboard_ext_tracks_close_pers_25184",
+   168,
+   180.05
+  ],
+  "tracks_6.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_001_25187",
+   2,
+   13.82
+  ],
+  "tracks_7.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_001_25187",
+   30,
+   42.02
+  ],
+  "tracks_8.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_001_25187",
+   50,
+   61.91
+  ],
+  "tracks_9.wav": [
+   "drive_across_field_slow_to_stop_onboard_ext_tracks_close_pers_001_25187",
+   64,
+   75.75
+  ],
+  "truck_0.wav": [
+   "drive+engine 0",
+   "hpss"
+  ],
+  "truck_1.wav": [
+   "drive+engine 1",
+   "hpss"
+  ],
+  "truck_2.wav": [
+   "drive+engine 2",
+   "hpss"
+  ],
+  "truck_3.wav": [
+   "drive+engine 3",
+   "hpss"
+  ],
+  "truck_4.wav": [
+   "drive+engine 4",
+   "hpss"
+  ],
+  "truck_5.wav": [
+   "drive+engine 6",
+   "hpss"
+  ],
+  "truck_6.wav": [
+   "drive+engine 9",
+   "hpss"
+  ],
+  "truck_7.wav": [
+   "drive+engine 11",
+   "hpss"
+  ],
+  "truckfar_0.wav": [
+   "far 0",
+   "lowpass"
+  ],
+  "truckfar_1.wav": [
+   "far 2",
+   "lowpass"
+  ],
+  "truckfar_2.wav": [
+   "far 4",
+   "lowpass"
+  ],
+  "truckfar_3.wav": [
+   "far 6",
+   "lowpass"
+  ],
+  "turret_0.wav": [
+   "../zapsplat_warfare_tank_matilda_mrk_2_gun_elevate_then_lower_engine_off_25204",
+   0.1,
+   3.2
+  ],
+  "turret_1.wav": [
+   "../zapsplat_warfare_tank_matilda_mrk_2_gun_elevate_then_lower_engine_off_25204",
+   4.05,
+   6.1
+  ]
+ }
+}

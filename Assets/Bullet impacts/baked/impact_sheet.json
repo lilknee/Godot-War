@@ -1,0 +1,16 @@
+{
+  "sheet": "impact_sheet.png",
+  "cols": 6,
+  "rows": 4,
+  "frames": 24,
+  "ease": 1.3,
+  "duration": 0.46,
+  "source": "Bullet impact on walls.mov",
+  "source_range": [
+    34,
+    166
+  ],
+  "source_span_s": 2.2,
+  "premultiplied": true,
+  "kind": "overlay"
+}

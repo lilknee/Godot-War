@@ -1,0 +1,41 @@
+{
+ "source": "https://polyhaven.com/textures  (CC0)",
+ "plates": {
+  "earth": "dry_mud_field_001",
+  "snow": "procedural",
+  "plaster": "concrete_wall_008",
+  "brick": "brick_wall_006"
+ },
+ "ground": {
+  "px": 2048,
+  "slabs": 1,
+  "metres": 6.0
+ },
+ "sand": {
+  "px": 1024,
+  "metres": 3.6
+ },
+ "stone": {
+  "px": 2048,
+  "metres": 1.55
+ },
+ "palette": {
+  "earth": [
+   0.0931,
+   0.0855,
+   0.0809
+  ],
+  "snow": [
+   0.7786,
+   0.8064,
+   0.8702
+  ],
+  "stone": [
+   0.2312,
+   0.1725,
+   0.123
+  ]
+ },
+ "spall": 0.305,
+ "frost": 0.0004
+}

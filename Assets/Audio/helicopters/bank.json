@@ -1,0 +1,840 @@
+{
+ "accents": {
+  "farslap": [
+   "farslap_0.wav",
+   "farslap_1.wav"
+  ],
+  "lift": [
+   "lift_0.wav",
+   "lift_1.wav",
+   "lift_2.wav"
+  ],
+  "settle": [
+   "settle_0.wav"
+  ],
+  "shutdown": [
+   "shutdown_0.wav"
+  ],
+  "slap": [
+   "slap_0.wav",
+   "slap_1.wav",
+   "slap_2.wav",
+   "slap_3.wav",
+   "slap_4.wav",
+   "slap_5.wav"
+  ],
+  "start": [
+   "start_0.wav",
+   "start_1.wav",
+   "start_2.wav"
+  ],
+  "throttle": [
+   "throttle_0.wav",
+   "throttle_1.wav",
+   "throttle_2.wav"
+  ]
+ },
+ "len": {
+  "away_0.wav": 8.225,
+  "away_1.wav": 7.4,
+  "away_2.wav": 11.976,
+  "away_3.wav": 10.68,
+  "away_4.wav": 10.778,
+  "away_5.wav": 11.355,
+  "away_6.wav": 8.64,
+  "chop_0.wav": 10.265,
+  "chop_1.wav": 10.965,
+  "chop_2.wav": 8.715,
+  "chop_3.wav": 11.4,
+  "far_0.wav": 12.101,
+  "far_1.wav": 10.29,
+  "far_10.wav": 11.355,
+  "far_11.wav": 11.103,
+  "far_12.wav": 11.841,
+  "far_13.wav": 10.474,
+  "far_2.wav": 11.798,
+  "far_3.wav": 10.708,
+  "far_4.wav": 12.828,
+  "far_5.wav": 9.588,
+  "far_6.wav": 13.009,
+  "far_7.wav": 10.086,
+  "far_8.wav": 12.218,
+  "far_9.wav": 10.316,
+  "farslap_0.wav": 4.0,
+  "farslap_1.wav": 4.0,
+  "full_0.wav": 11.135,
+  "full_1.wav": 11.39,
+  "full_2.wav": 10.99,
+  "full_3.wav": 11.055,
+  "full_4.wav": 11.03,
+  "full_5.wav": 11.22,
+  "full_6.wav": 11.15,
+  "full_7.wav": 11.255,
+  "full_8.wav": 11.085,
+  "hover_0.wav": 11.295,
+  "hover_1.wav": 11.44,
+  "hover_10.wav": 9.05,
+  "hover_2.wav": 11.18,
+  "hover_3.wav": 10.96,
+  "hover_4.wav": 11.21,
+  "hover_5.wav": 11.14,
+  "hover_6.wav": 11.12,
+  "hover_7.wav": 11.02,
+  "hover_8.wav": 11.41,
+  "hover_9.wav": 11.35,
+  "idle_0.wav": 11.195,
+  "idle_1.wav": 11.37,
+  "idle_10.wav": 11.33,
+  "idle_11.wav": 11.06,
+  "idle_12.wav": 11.355,
+  "idle_13.wav": 11.08,
+  "idle_14.wav": 10.995,
+  "idle_15.wav": 11.245,
+  "idle_2.wav": 11.02,
+  "idle_3.wav": 11.145,
+  "idle_4.wav": 11.33,
+  "idle_5.wav": 11.3,
+  "idle_6.wav": 10.97,
+  "idle_7.wav": 11.115,
+  "idle_8.wav": 11.4,
+  "idle_9.wav": 11.38,
+  "lift_0.wav": 8.5,
+  "lift_1.wav": 8.5,
+  "lift_2.wav": 10.0,
+  "mid_0.wav": 10.05,
+  "mid_1.wav": 9.875,
+  "mid_2.wav": 11.375,
+  "mid_3.wav": 10.006,
+  "mid_4.wav": 9.448,
+  "mid_5.wav": 12.116,
+  "mid_6.wav": 10.986,
+  "mid_7.wav": 10.47,
+  "settle_0.wav": 10.5,
+  "shutdown_0.wav": 9.131,
+  "slap_0.wav": 3.5,
+  "slap_1.wav": 3.5,
+  "slap_2.wav": 3.5,
+  "slap_3.wav": 3.5,
+  "slap_4.wav": 3.5,
+  "slap_5.wav": 3.5,
+  "start_0.wav": 7.356,
+  "start_1.wav": 7.412,
+  "start_2.wav": 8.881,
+  "throttle_0.wav": 4.011,
+  "throttle_1.wav": 4.096,
+  "throttle_2.wav": 4.181,
+  "toward_0.wav": 11.853,
+  "toward_1.wav": 11.125,
+  "toward_2.wav": 11.717,
+  "toward_3.wav": 11.016,
+  "toward_4.wav": 11.178
+ },
+ "loops": {
+  "away": [
+   "away_0.wav",
+   "away_1.wav",
+   "away_2.wav",
+   "away_3.wav",
+   "away_4.wav",
+   "away_5.wav",
+   "away_6.wav"
+  ],
+  "chop": [
+   "chop_0.wav",
+   "chop_1.wav",
+   "chop_2.wav",
+   "chop_3.wav"
+  ],
+  "far": [
+   "far_0.wav",
+   "far_1.wav",
+   "far_2.wav",
+   "far_3.wav",
+   "far_4.wav",
+   "far_5.wav",
+   "far_6.wav",
+   "far_7.wav",
+   "far_8.wav",
+   "far_9.wav",
+   "far_10.wav",
+   "far_11.wav",
+   "far_12.wav",
+   "far_13.wav"
+  ],
+  "full": [
+   "full_0.wav",
+   "full_1.wav",
+   "full_2.wav",
+   "full_3.wav",
+   "full_4.wav",
+   "full_5.wav",
+   "full_6.wav",
+   "full_7.wav",
+   "full_8.wav"
+  ],
+  "hover": [
+   "hover_0.wav",
+   "hover_1.wav",
+   "hover_2.wav",
+   "hover_3.wav",
+   "hover_4.wav",
+   "hover_5.wav",
+   "hover_6.wav",
+   "hover_7.wav",
+   "hover_8.wav",
+   "hover_9.wav",
+   "hover_10.wav"
+  ],
+  "idle": [
+   "idle_0.wav",
+   "idle_1.wav",
+   "idle_2.wav",
+   "idle_3.wav",
+   "idle_4.wav",
+   "idle_5.wav",
+   "idle_6.wav",
+   "idle_7.wav",
+   "idle_8.wav",
+   "idle_9.wav",
+   "idle_10.wav",
+   "idle_11.wav",
+   "idle_12.wav",
+   "idle_13.wav",
+   "idle_14.wav",
+   "idle_15.wav"
+  ],
+  "mid": [
+   "mid_0.wav",
+   "mid_1.wav",
+   "mid_2.wav",
+   "mid_3.wav",
+   "mid_4.wav",
+   "mid_5.wav",
+   "mid_6.wav",
+   "mid_7.wav"
+  ],
+  "toward": [
+   "toward_0.wav",
+   "toward_1.wav",
+   "toward_2.wav",
+   "toward_3.wav",
+   "toward_4.wav"
+  ]
+ },
+ "src": {
+  "away_0.wav": [
+   "Exterior Pass By Fast 100KMH",
+   18,
+   28,
+   1.132
+  ],
+  "away_1.wav": [
+   "Exterior Pass By Medium Overhead",
+   30,
+   39.5,
+   1.1453
+  ],
+  "away_2.wav": [
+   "Exterior Approach Hover Blade Chop Away",
+   139,
+   152,
+   1.0316
+  ],
+  "away_3.wav": [
+   "Exterior Start Idle Steady Away Near",
+   269,
+   281,
+   1.0257
+  ],
+  "away_4.wav": [
+   "Exterior Start Throttle Up Away By Medium",
+   189,
+   201,
+   1.0554
+  ],
+  "away_5.wav": [
+   "Exterior Start Pass By Very Close",
+   256,
+   268,
+   1.0
+  ],
+  "away_6.wav": [
+   "Exterior Away Overhead Medium Distant",
+   25,
+   35,
+   1.037
+  ],
+  "chop_0.wav": [
+   "Exterior Approach Hover Blade Chop Away",
+   66.5,
+   77.5,
+   1.0
+  ],
+  "chop_1.wav": [
+   "Exterior Approach Hover Blade Chop Away",
+   123,
+   135,
+   1.0
+  ],
+  "chop_2.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   35,
+   44.5,
+   1.0
+  ],
+  "chop_3.wav": [
+   "Exterior Away Overhead Medium Distant",
+   9,
+   21,
+   1.0
+  ],
+  "far_0.wav": [
+   "Exterior Pass By Distant 1",
+   9,
+   21,
+   0.9276
+  ],
+  "far_1.wav": [
+   "Exterior Pass By Distant 1",
+   26,
+   38,
+   1.0773
+  ],
+  "far_10.wav": [
+   "Exterior Approach Hover Blade Chop Away",
+   168,
+   180,
+   1.0
+  ],
+  "far_11.wav": [
+   "Exterior Approach Hover Blade Chop Away",
+   181,
+   193,
+   1.0002
+  ],
+  "far_12.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   0.5,
+   12,
+   0.9104
+  ],
+  "far_13.wav": [
+   "Exterior Start Throttle Up Away By Medium",
+   210,
+   222,
+   1.0555
+  ],
+  "far_2.wav": [
+   "Exterior Pass By Distant 2",
+   2,
+   14,
+   0.9413
+  ],
+  "far_3.wav": [
+   "Exterior Pass By Distant 2",
+   23,
+   35,
+   1.06
+  ],
+  "far_4.wav": [
+   "Exterior Pass By Distant 3",
+   3,
+   15,
+   0.8711
+  ],
+  "far_5.wav": [
+   "Exterior Pass By Distant 3",
+   26,
+   38,
+   1.1478
+  ],
+  "far_6.wav": [
+   "Exterior Pass By Distant 4",
+   8,
+   20,
+   0.8748
+  ],
+  "far_7.wav": [
+   "Exterior Pass By Distant 4",
+   33,
+   45,
+   1.1273
+  ],
+  "far_8.wav": [
+   "Exterior Pass By Distant 5_",
+   3,
+   15,
+   0.9093
+  ],
+  "far_9.wav": [
+   "Exterior Pass By Distant 5_",
+   23,
+   35,
+   1.0988
+  ],
+  "farslap_0.wav": [
+   [
+    "Exterior Away Overhead Medium Distant",
+    12.0,
+    16.0,
+    1.0
+   ]
+  ],
+  "farslap_1.wav": [
+   [
+    "Exterior Pass By Distant 5_",
+    5.0,
+    9.0,
+    1.0
+   ]
+  ],
+  "full_0.wav": [
+   "Exterior Start Idle Steady Away Near",
+   160,
+   172,
+   1.0
+  ],
+  "full_1.wav": [
+   "Exterior Start Idle Steady Away Near",
+   176,
+   188,
+   1.0
+  ],
+  "full_2.wav": [
+   "Exterior Start Idle Steady Away Near",
+   192,
+   204,
+   1.0
+  ],
+  "full_3.wav": [
+   "Exterior Start Idle Steady Away Near",
+   208,
+   220,
+   1.0
+  ],
+  "full_4.wav": [
+   "Exterior Start Idle Steady Away Near",
+   224,
+   236,
+   1.0
+  ],
+  "full_5.wav": [
+   "Exterior Start Pass By Very Close",
+   166,
+   178,
+   1.0
+  ],
+  "full_6.wav": [
+   "Exterior Start Pass By Very Close",
+   182,
+   194,
+   1.0
+  ],
+  "full_7.wav": [
+   "Exterior Start Pass By Very Close",
+   198,
+   210,
+   1.0
+  ],
+  "full_8.wav": [
+   "Exterior Start Pass By Very Close",
+   214,
+   226,
+   1.0
+  ],
+  "hover_0.wav": [
+   "Exterior Approach Hover Blade Chop Away",
+   30,
+   42,
+   1.0
+  ],
+  "hover_1.wav": [
+   "Exterior Approach Hover Blade Chop Away",
+   44,
+   56,
+   1.0
+  ],
+  "hover_10.wav": [
+   "Exterior Start Pass By Very Close",
+   243,
+   253,
+   1.0
+  ],
+  "hover_2.wav": [
+   "Exterior Approach Hover Blade Chop Away",
+   82,
+   94,
+   1.0
+  ],
+  "hover_3.wav": [
+   "Exterior Approach Hover Blade Chop Away",
+   98,
+   110,
+   1.0
+  ],
+  "hover_4.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   60,
+   72,
+   1.0
+  ],
+  "hover_5.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   74,
+   86,
+   1.0
+  ],
+  "hover_6.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   88,
+   100,
+   1.0
+  ],
+  "hover_7.wav": [
+   "Exterior Approach Pass By Land Near",
+   46,
+   58,
+   1.0
+  ],
+  "hover_8.wav": [
+   "Exterior Approach Pass By Land Near",
+   62,
+   74,
+   1.0
+  ],
+  "hover_9.wav": [
+   "Exterior Approach Pass By Land Near",
+   74,
+   86,
+   1.0
+  ],
+  "idle_0.wav": [
+   "Exterior Start Idle Steady Away Near",
+   40,
+   52,
+   1.0
+  ],
+  "idle_1.wav": [
+   "Exterior Start Idle Steady Away Near",
+   54,
+   66,
+   1.0
+  ],
+  "idle_10.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   188,
+   200,
+   1.0
+  ],
+  "idle_11.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   204,
+   216,
+   1.0
+  ],
+  "idle_12.wav": [
+   "Exterior Start Pass By Very Close",
+   60,
+   72,
+   1.0
+  ],
+  "idle_13.wav": [
+   "Exterior Start Pass By Very Close",
+   80,
+   92,
+   1.0
+  ],
+  "idle_14.wav": [
+   "Exterior Start Pass By Very Close",
+   100,
+   112,
+   1.0
+  ],
+  "idle_15.wav": [
+   "Exterior Start Pass By Very Close",
+   118,
+   130,
+   1.0
+  ],
+  "idle_2.wav": [
+   "Exterior Start Idle Steady Away Near",
+   70,
+   82,
+   1.0
+  ],
+  "idle_3.wav": [
+   "Exterior Start Idle Steady Away Near",
+   86,
+   98,
+   1.0
+  ],
+  "idle_4.wav": [
+   "Exterior Start Idle Steady Away Near",
+   104,
+   116,
+   1.0
+  ],
+  "idle_5.wav": [
+   "Exterior Start Idle Steady Away Near",
+   120,
+   132,
+   1.0
+  ],
+  "idle_6.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   116,
+   128,
+   1.0
+  ],
+  "idle_7.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   134,
+   146,
+   1.0
+  ],
+  "idle_8.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   152,
+   164,
+   1.0
+  ],
+  "idle_9.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   170,
+   182,
+   1.0
+  ],
+  "lift_0.wav": [
+   [
+    "Exterior Start Idle Steady Away Near",
+    256.0,
+    264.5,
+    1.0
+   ]
+  ],
+  "lift_1.wav": [
+   [
+    "Exterior Start Pass By Very Close",
+    241.0,
+    249.5,
+    1.0
+   ]
+  ],
+  "lift_2.wav": [
+   [
+    "Exterior Start Throttle Up Away By Medium",
+    171.0,
+    181.0,
+    1.0
+   ]
+  ],
+  "mid_0.wav": [
+   "Exterior Pass By Medium Distant",
+   2,
+   13,
+   1.0124
+  ],
+  "mid_1.wav": [
+   "Exterior Pass By Medium Distant",
+   13,
+   24,
+   1.0172
+  ],
+  "mid_2.wav": [
+   "Exterior Pass By Medium Distant",
+   37,
+   49,
+   1.0
+  ],
+  "mid_3.wav": [
+   "Exterior Away Overhead Medium Distant",
+   1,
+   12,
+   1.0274
+  ],
+  "mid_4.wav": [
+   "Exterior Away Overhead Medium Distant",
+   35,
+   46,
+   1.06
+  ],
+  "mid_5.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   8,
+   20,
+   0.9096
+  ],
+  "mid_6.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   20,
+   31,
+   0.9394
+  ],
+  "mid_7.wav": [
+   "Exterior Start Throttle Up Away By Medium",
+   200,
+   212,
+   1.0597
+  ],
+  "settle_0.wav": [
+   [
+    "Exterior Approach Pass By Near Land Shut Off",
+    102.5,
+    113.0,
+    1.0
+   ]
+  ],
+  "shutdown_0.wav": [
+   [
+    "Exterior Approach Pass By Near Land Shut Off",
+    222.5,
+    238.0,
+    1.7
+   ]
+  ],
+  "slap_0.wav": [
+   [
+    "Exterior Approach Hover Blade Chop Away",
+    67.0,
+    70.5,
+    1.0
+   ]
+  ],
+  "slap_1.wav": [
+   [
+    "Exterior Approach Hover Blade Chop Away",
+    72.0,
+    75.5,
+    1.0
+   ]
+  ],
+  "slap_2.wav": [
+   [
+    "Exterior Approach Hover Blade Chop Away",
+    124.0,
+    127.5,
+    1.0
+   ]
+  ],
+  "slap_3.wav": [
+   [
+    "Exterior Approach Hover Blade Chop Away",
+    129.5,
+    133.0,
+    1.0
+   ]
+  ],
+  "slap_4.wav": [
+   [
+    "Exterior Approach Pass By Near Land Shut Off",
+    36.0,
+    39.5,
+    1.0
+   ]
+  ],
+  "slap_5.wav": [
+   [
+    "Exterior Approach Pass By Near Land Shut Off",
+    40.0,
+    43.5,
+    1.0
+   ]
+  ],
+  "start_0.wav": [
+   [
+    "Exterior Start Idle Steady Away Near",
+    5.0,
+    9.4,
+    1.0
+   ],
+   [
+    "Exterior Start Idle Steady Away Near",
+    139.0,
+    156.0,
+    5.0
+   ]
+  ],
+  "start_1.wav": [
+   [
+    "Exterior Start Pass By Very Close",
+    1.4,
+    5.6,
+    1.0
+   ],
+   [
+    "Exterior Start Pass By Very Close",
+    138.0,
+    160.0,
+    6.0
+   ]
+  ],
+  "start_2.wav": [
+   [
+    "Exterior Start Throttle Up Away By Medium",
+    2.2,
+    7.4,
+    1.0
+   ],
+   [
+    "Exterior Start Throttle Up Away By Medium",
+    112.0,
+    141.0,
+    7.0
+   ]
+  ],
+  "throttle_0.wav": [
+   [
+    "Exterior Start Idle Steady Away Near",
+    138.5,
+    156.0,
+    4.4
+   ]
+  ],
+  "throttle_1.wav": [
+   [
+    "Exterior Start Pass By Very Close",
+    138.0,
+    160.0,
+    5.4
+   ]
+  ],
+  "throttle_2.wav": [
+   [
+    "Exterior Start Throttle Up Away By Medium",
+    112.0,
+    141.0,
+    7.0
+   ]
+  ],
+  "toward_0.wav": [
+   "Exterior Approach Pass By Near Land Shut Off",
+   31,
+   43,
+   0.966
+  ],
+  "toward_1.wav": [
+   "Exterior Pass By Fast 100KMH",
+   6,
+   16.5,
+   0.8832
+  ],
+  "toward_2.wav": [
+   "Exterior Pass By Medium Overhead",
+   15,
+   26,
+   0.8726
+  ],
+  "toward_3.wav": [
+   "Exterior Approach Pass By Land Near",
+   13,
+   24.5,
+   0.9554
+  ],
+  "toward_4.wav": [
+   "Exterior Approach Hover Blade Chop Away",
+   17,
+   29,
+   1.0055
+  ]
+ }
+}

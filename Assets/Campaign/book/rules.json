@@ -1,0 +1,232 @@
+{
+	"book": "rules",
+	"about": "The campaign's numbers someone might want to tune (docs/campaign/FOUNDATION.md rule 1). Read once at a war's start; a mod patches any of them. Grouped by the system that reads them. 'fires' (CampaignFires, CampaignWar.barrage): the weight of guns a full preparation takes, a battery's error on its first volley at a new target and once it is on (metres), the seconds the first round falls ahead of the rest, the height a round comes on over its aim, the rounds a battle holds in the air at once, the launch report's dB, how long a mission stays on the map after it lands. 'air' (CampaignAir): a sortie's anti-air loss at even air (more when the enemy holds more of it), a strike's reach, suppression, morale and men hurt on paper (a section in the open), the aircraft's speed out, the bomb lane's length, the sorties a front command spends at an H-hour, how far behind the line a temporary strip must be, and how far off the railhead (a share of the front's width) each side's airfield stands. 'fuel' (CampaignFuel, the war setting FUEL): a FOB's reach for a hull unit's tank, beside it and in its reach the seconds to fill one from empty, the share under which a unit goes back to fill, a lorry load's litres a kilometre (paid out and back as it leaves), the seconds a fuel truck fills a unit in, how far from a FOB a dry unit needs a truck, and how near a hull in a battle must be to a fuel truck. 'roads' (CampaignRoads): a road's stretch in metres, how near a crater lies on it to be a hole, the pace a hole takes off a lorry and the least it leaves, how near engineers must be to fill and the seconds a section takes a hole, how often a side's idle guns shell the enemy's FOB roads and the share of a load a gun keeps before it will. 'ambush' (CampaignAmbush): a lorry's chance a kilometre of being lost in the kill zone, by each recon team and each drone team of the enemy in reach and under his drones overhead, what an escort leaves of it, the risk from which a convoy is escorted and how far an escort is fetched from, the real drones sent at a lorry in the live battle. 'recovery' (CampaignRecovery): how far engineers go for a wreck, how far behind the line it must lie, the seconds to hook it and to repair it at a FOB, the tow's share of their pace; with no engineers free, how far a FOB's recovery lorry goes out for one and the tow's share of a lorry's pace. 'radar' (CampaignRadar): the guns that answer a fix, the load under which a gun will not, a counter-battery volley's suppression and men hurt on paper, how long a fix is kept. 'grand' (2026-10-26, FROM YOUR FOB, CampaignStart and CampaignExpand): the rows of sectors each side holds at its railhead when a war starts from nothing, the free men an hour's share of which a war with no economy raises, how near the two sides' lines must come in a column to be in contact and how near before a commander digs lines there, what a neutral sector is worth taken (a town, a height, a road, how far forward) and the road depth off the main base that halves it, how many such errands an area starts at once, how near an enemy seen makes one a fight, how far a section is sent before a carrier is sent with it, the opening's units by role in the order a commander buys them, the strength an army must have had before it can be broken, what each side holds when the war opens (supply, and more for each area of a wider front, and men: its army is to buy), the share of the supply kept back for the lorries a commander still buys under, how much more a train brings for each half of the front held (the more ground, the bigger the train) and how much bigger every train is in a war whose whole army is still to raise (its men less so: the towns are where men come from; 'carry_min_onemap' (2026-10-30, THE RIDE ON ONE MAP): on ONE MAP a section sent further than this rides a carrier free beside it at the base (its towns stand 680 m from a base; 'carry_min' elsewhere); 'opening_onemap' (2026-10-30, THE MECH SQUADS FIRST): the commanders' first buys on ONE MAP instead, the mech squads first and the carriers before the first section on foot, so the general's men ride from the first minute (the user: the AI's infantry 'obviously very slow'); 'opening_assault' (2026-11-01, CITY ASSAULT, CityAssault): the same on its map, sections for the flags, its two BMPs and one tank among them; and a narrow front's trains as a front of so many areas), and the units a stretch must have before its commander puts a FOB on it. 'towns' (CampaignTowns): how near a point men must stand to take it on paper, the seconds one side alone there takes it, the men an hour a town pays the side holding every point of it, and how often it pays; and (2026-10-28, CampaignTownSupply) the supply a town and a city held whole pay their side's stock each time, the war seconds between payments, and how soon after a town is taken whole its first comes. 'grand' also has value_town_pay_h: the hours of a town's supply pay the commanders weigh a town not wholly theirs by (at value_depot a supply, as a depot's pay is weighed). 'helos' (CampaignHelos): how far from its pad a gunship goes, how far from the enemy's air defence it keeps, how fresh a sighting it flies at, the turnaround on its pad between sorties, how long it searches over a target gone before it turns home, the men's worth a target must be, the ammunition under which it comes back, how long it stays over a target, the share of a hull's damage it turns home on, and the men of his seen round a target past which it is too well defended to go in on. 'ground' (2026-10-27, CampaignGround, CONNECTED GROUND PAYS): the share of the old train every train still brings, the share more a side's connected ground brings when it holds all of it (half the front's connected ground: the train as it was), and what a field, a town and a city sector weigh in that share. 'depots' (2026-10-27, CampaignDepots, FROM YOUR FOB): the mirrored pairs of abandoned depots on each size of front, how near men must stand to take one and the seconds one side alone there takes it, how often a held one pays, how near its ammunition store re-arms its holder's units, and each kind's haul for the side that first takes it, its pay an hour while held (fuel, with FUEL on, in litres), and the ammunition store's stock in FOBs' worth. 'trench' (2026-10-27, CampaignTrenchWar and CampaignTrenchAdapt, THE TRENCH WAR start only): how far behind the contact the opening's forward and main lines are sited and the stage each opens at, the strongpoints a fire trench is cut into (their length and the gaps between), a stretch of line (its longest, how near a unit must stand to be in it and how far to leave it, the seconds alone in it that take it and the men holding or assaulting it that can, the ground held for it behind it and, taken, in front of it), the cover table (a unit walking in the open, holding in it, on a tree line, the most a scrape adds, a line's protection by stage against fire and against shells, how much settling in adds and over how long, a taken trench's share until it is turned and the seconds turning takes, the close fight's weight a stage), the front command's extra weight a stage of dug line, and the adaptive defence (a block's length, how far behind a lost stretch the cut-off line is dug, how often an empty stretch is manned and from how far, how long a lost stretch is answered, how long the enemy must have held it before lines are dug against it, and the most undug lines of its own a side keeps; the opening's garrisons (how far a front unit is fetched to a strongpoint, the shortest strongpoint that gets one), no man's land's belt (the least gap between the lines it is laid in, how near and how far out of each line its minefields go and the most of the gap they take, a cluster's spacing and its mines, each side's row of tank traps as a share of the gap and its least and most), and a push (how near the enemy seen in front of a strongpoint and how many make one, the units sent in from the sectors either side, how often a stretch of front, from how far).",
+	"rules": {
+		"economy": {
+			"train_every": 1200,
+			"train_supply_per_area": 500,
+			"train_men_per_area": 4,
+			"airlift_men": 12,
+			"keep_supply": 2500
+		},
+		"logistics": {
+			"lorry_speed": 8.5,
+			"fob_reach": 900,
+			"live_open": 36
+		},
+		"reinforce": {
+			"show_enemy_unseen": false,
+			"countdown_from": 600
+		},
+		"victory": {
+			"railhead_hold": 1800,
+			"front_share": 0.75,
+			"front_hold": 21600,
+			"army_left": 0.2
+		},
+		"diary": {
+			"kept": 400
+		},
+		"weather": {
+			"season_days": 10
+		},
+		"men": {
+			"paper_xp_per_loss": 3.0,
+			"fallen_kept": 400,
+			"roll_fed": 60
+		},
+		"fires": {
+			"barrage_full": 1.0,
+			"first_error": 70,
+			"adjusted_error": 22,
+			"warning_gap": 5.0,
+			"spawn_height": 40,
+			"in_flight_max": 30,
+			"report_db": -10.0,
+			"kept_after": 20
+		},
+		"air": {
+			"aa_base": 0.12,
+			"strike_r": 160,
+			"strike_supp": 0.6,
+			"strike_morale": 0.15,
+			"strike_hurt": 2.0,
+			"strike_speed": 120,
+			"lane": 220,
+			"h_hour_sorties": 2,
+			"strip_keep": 500,
+			"field_side": 0.22
+		},
+		"fuel": {
+			"fob_reach": 900,
+			"beside": 160,
+			"fill_s": 300,
+			"reach_fill_s": 1200,
+			"low": 0.25,
+			"lorry_per_km": 1.5,
+			"truck_fill_s": 240,
+			"need_far": 260,
+			"live_r": 45
+		},
+		"roads": {
+			"stretch": 100,
+			"hit_m": 16,
+			"slow_per_hole": 0.22,
+			"min_pace": 0.3,
+			"mend_r": 140,
+			"mend_s": 150,
+			"interdict_every": 240,
+			"interdict_keep": 0.7
+		},
+		"ambush": {
+			"kill_zone_per_km": 0.05,
+			"recon_r": 1500,
+			"recon_per_km": 0.03,
+			"drone_r": 3000,
+			"drone_per_km": 0.0,
+			"overhead_per_km": 0.04,
+			"escort_cut": 0.4,
+			"escort_at": 0.015,
+			"escort_pick": 500,
+			"live_drones": 2
+		},
+		"recovery": {
+			"far": 3000,
+			"keep_from_line": 250,
+			"hook_s": 120,
+			"repair_s": 3600,
+			"tow_pace": 0.6,
+			"lorry_r": 2500,
+			"lorry_tow": 0.5
+		},
+		"grand": {
+			"home_rows": 1,
+			"free_men_base": 400,
+			"contact_gap": 500,
+			"line_contact": 2200,
+			"value_town": 2.5,
+			"value_town_pay_h": 6,
+			"value_height": 0.6,
+			"value_road": 0.4,
+			"value_forward": 0.5,
+			"depth_m": 6000,
+			"targets_at_once": 2,
+			"threat_r": 900,
+			"carry_min": 1000,
+			"carry_min_onemap": 400,
+			"opening": ["RIFLES", "RECON", "IFV", "RIFLES", "APC", "RIFLES", "IFV", "MG", "AT", "TANKS", "MORTAR", "IFV"],
+			"opening_onemap": ["IFV", "IFV", "RECON", "IFV", "APC", "RIFLES", "TANKS", "IFV", "MG", "AT", "MORTAR", "IFV"],
+			"opening_assault": ["IFV", "RIFLES", "RECON", "IFV", "RIFLES", "MG", "RIFLES", "TANKS", "AT", "MORTAR", "RIFLES", "ENGINEERS", "RIFLES", "MG"],
+			"army_min": 60,
+			"start_supply": 6000,
+			"start_supply_per_area": 1500,
+			"start_men": 120,
+			"train_ground": 0.0,
+			"keep_k": 0.6,
+			"train_k": 2.0,
+			"train_areas_min": 4,
+			"train_men_k": 0.6,
+			"fob_units": 3
+		},
+		"towns": {
+			"reach": 120,
+			"capture_s": 120,
+			"men_hour": 25,
+			"pay_every": 60,
+			"supply": 50,
+			"city_supply": 100,
+			"supply_every": 240,
+			"supply_first": 15
+		},
+		"ground": {
+			"base_k": 0.6,
+			"pay_k": 0.8,
+			"field_w": 1,
+			"town_w": 3,
+			"city_w": 5
+		},
+		"depots": {
+			"pairs": [2, 3, 4, 6],
+			"reach": 120,
+			"capture_s": 90,
+			"pay_every": 60,
+			"ammo_reach": 600,
+			"grain": {"supply": 2000, "hour": 300},
+			"fuel": {"supply": 1500, "hour": 200, "fuel": 8000, "fuel_hour": 1000},
+			"ammo": {"supply": 1200, "hour": 150, "stock": 4.0}
+		},
+		"helos": {
+			"radius": 7000,
+			"aa_keep": 1100,
+			"fresh_s": 75,
+			"worth_men": 8,
+			"back_ammo": 0.3,
+			"hover_s": 150,
+			"turnaround_s": 480,
+			"search_s": 60,
+			"damaged": 0.35,
+			"defended_men": 40
+		},
+		"radar": {
+			"answer_guns": 2,
+			"answer_keep": 0.15,
+			"answer_supp": 0.25,
+			"answer_hurt": 0.6,
+			"fix_kept": 900
+		},
+		"trench": {
+			"fwd_back": 150,
+			"main_back": 700,
+			"open_forward": 4,
+			"open_main": 2,
+			"strongpoint": [110, 160],
+			"gap": [26, 38],
+			"stretch_max": 200,
+			"in_r": 32,
+			"leave_r": 52,
+			"take_s": 45,
+			"take_men": 4,
+			"band": 40,
+			"pin_depth": 320,
+			"pin_front": 120,
+			"open_move": 0.8,
+			"open_hold": 1.3,
+			"trees": 2.0,
+			"scrape": 0.5,
+			"line_direct": [7.0, 8.5, 10.0, 11.5],
+			"line_indirect": [3.5, 4.5, 8.0, 9.0],
+			"settle": 0.3,
+			"settle_s": 3600,
+			"taken_k": 0.55,
+			"turn_s": 1200,
+			"close_stage": 0.5,
+			"op_line": 0.2,
+			"block_len": 70,
+			"cut_depth": 170,
+			"man_every": 90,
+			"man_r": 1300,
+			"answer_s": 5400,
+			"answer_after": 90,
+			"ai_lines_max": 24,
+			"garrison_r": 420,
+			"garrison_min_len": 40,
+			"belt_min_gap": 100,
+			"belt_near": 40,
+			"belt_share": 0.42,
+			"belt_far": 170,
+			"belt_every": 36,
+			"belt_mines": [2, 4],
+			"trap_at": [0.32, 55, 125],
+			"trap_min_gap": 70,
+			"trap_half": 0.45,
+			"trap_rows": 2,
+			"trap_band2": 200,
+			"trap_band_gap": 24,
+			"push_r": 350,
+			"push_seen": 2,
+			"reinforce_n": 3,
+			"reinforce_every": 600,
+			"reinforce_r": 2600
+		}
+	}
+}

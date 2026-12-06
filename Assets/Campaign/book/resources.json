@@ -1,0 +1,9 @@
+{
+	"book": "resources",
+	"about": "What a side spends (docs/campaign/FOUNDATION.md). 'supply' is the RTS's own supply (crates: ammunition, fuel and stores in one); 'manpower' its men. A mod adds a resource here; the economy (CampaignEconomy) keeps a stock of every one listed. 'setting' names the war setting off the start page a resource is kept under (fuel: FUEL, CampaignFuel), off by default; 'train_per_area' what each train brings of it an area of front held.",
+	"defs": [
+		{"id": "supply", "name": "Supply", "unit": "crates", "start": 6000, "cap": 40000},
+		{"id": "manpower", "name": "Manpower", "unit": "men", "start": 80, "cap": 600},
+		{"id": "fuel", "name": "Fuel", "unit": "litres", "start": 12000, "cap": 80000, "setting": "fuel", "train_per_area": 400}
+	]
+}

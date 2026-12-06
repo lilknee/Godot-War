@@ -1,0 +1,927 @@
+{
+ "layers": [
+  {
+   "bake": "wspruce04",
+   "object": "chvol9_04",
+   "turn": 0,
+   "metres": 7.832699416987598,
+   "metres_v": 15.07647406578064,
+   "anchor": [
+    0.5,
+    0.8635826725221549
+   ],
+   "sun_metres": 15.82112607240677,
+   "sun_anchor": [
+    0.5,
+    0.8807142863255746
+   ],
+   "height": 14.724,
+   "box": [
+    0.0,
+    0.00781,
+    0.78759,
+    0.92285
+   ],
+   "foot": {
+    "h": 0.3,
+    "r": 0.181,
+    "node": "chvol9_04__foot",
+    "tris": 900,
+    "glb": "wspruce04_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_04__near",
+    "tris": 135240,
+    "glb": "wspruce04_near.glb"
+   },
+   "sun_box": [
+    0.27539,
+    0.06836,
+    0.67578,
+    1.0
+   ],
+   "fall": {
+    "node": "chvol9_04__fall",
+    "tris": 44684,
+    "glb": "wspruce04_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce04",
+   "object": "chvol9_04",
+   "turn": 1,
+   "metres": 7.832699416987598,
+   "metres_v": 15.07647406578064,
+   "anchor": [
+    0.5,
+    0.8635826725221549
+   ],
+   "sun_metres": 15.82112607240677,
+   "sun_anchor": [
+    0.5,
+    0.8807142863255746
+   ],
+   "height": 14.724,
+   "box": [
+    0.0,
+    0.07324,
+    0.77632,
+    1.0
+   ],
+   "foot": {
+    "h": 0.3,
+    "r": 0.181,
+    "node": "chvol9_04__foot",
+    "tris": 900,
+    "glb": "wspruce04_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_04__near",
+    "tris": 135240,
+    "glb": "wspruce04_near.glb"
+   },
+   "sun_box": [
+    0.37891,
+    0.03516,
+    0.78125,
+    0.98242
+   ],
+   "fall": {
+    "node": "chvol9_04__fall",
+    "tris": 44684,
+    "glb": "wspruce04_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce04",
+   "object": "chvol9_04",
+   "turn": 2,
+   "metres": 7.832699416987598,
+   "metres_v": 15.07647406578064,
+   "anchor": [
+    0.5,
+    0.8635826725221549
+   ],
+   "sun_metres": 15.82112607240677,
+   "sun_anchor": [
+    0.5,
+    0.8807142863255746
+   ],
+   "height": 14.724,
+   "box": [
+    0.21241,
+    0.05957,
+    1.0,
+    0.99121
+   ],
+   "foot": {
+    "h": 0.3,
+    "r": 0.181,
+    "node": "chvol9_04__foot",
+    "tris": 900,
+    "glb": "wspruce04_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_04__near",
+    "tris": 135240,
+    "glb": "wspruce04_near.glb"
+   },
+   "sun_box": [
+    0.32422,
+    0.0,
+    0.72461,
+    0.93359
+   ],
+   "fall": {
+    "node": "chvol9_04__fall",
+    "tris": 44684,
+    "glb": "wspruce04_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce04",
+   "object": "chvol9_04",
+   "turn": 3,
+   "metres": 7.832699416987598,
+   "metres_v": 15.07647406578064,
+   "anchor": [
+    0.5,
+    0.8635826725221549
+   ],
+   "sun_metres": 15.82112607240677,
+   "sun_anchor": [
+    0.5,
+    0.8807142863255746
+   ],
+   "height": 14.724,
+   "box": [
+    0.22368,
+    0.0,
+    1.0,
+    0.9209
+   ],
+   "foot": {
+    "h": 0.3,
+    "r": 0.181,
+    "node": "chvol9_04__foot",
+    "tris": 900,
+    "glb": "wspruce04_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_04__near",
+    "tris": 135240,
+    "glb": "wspruce04_near.glb"
+   },
+   "sun_box": [
+    0.21875,
+    0.0293,
+    0.62109,
+    0.93945
+   ],
+   "fall": {
+    "node": "chvol9_04__fall",
+    "tris": 44684,
+    "glb": "wspruce04_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce09",
+   "object": "chvol9_09",
+   "turn": 0,
+   "metres": 6.606609242996202,
+   "metres_v": 12.71648094892502,
+   "anchor": [
+    0.5,
+    1.0128793059124304
+   ],
+   "sun_metres": 13.244016577005388,
+   "sun_anchor": [
+    0.5,
+    1.0410636428220144
+   ],
+   "height": 15.108,
+   "box": [
+    0.07519,
+    0.00781,
+    0.90789,
+    1.0
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_09__foot",
+    "tris": 900,
+    "glb": "wspruce09_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_09__near",
+    "tris": 122517,
+    "glb": "wspruce09_near.gltf"
+   },
+   "sun_box": [
+    0.31445,
+    0.01562,
+    0.7207,
+    0.9707
+   ],
+   "fall": {
+    "node": "chvol9_09__fall",
+    "tris": 42945,
+    "glb": "wspruce09_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce09",
+   "object": "chvol9_09",
+   "turn": 1,
+   "metres": 6.606609242996202,
+   "metres_v": 12.71648094892502,
+   "anchor": [
+    0.5,
+    1.0128793059124304
+   ],
+   "sun_metres": 13.244016577005388,
+   "sun_anchor": [
+    0.5,
+    1.0410636428220144
+   ],
+   "height": 15.108,
+   "box": [
+    0.13158,
+    0.02246,
+    0.93797,
+    0.97949
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_09__foot",
+    "tris": 900,
+    "glb": "wspruce09_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_09__near",
+    "tris": 122517,
+    "glb": "wspruce09_near.gltf"
+   },
+   "sun_box": [
+    0.29688,
+    0.00195,
+    0.70703,
+    1.0
+   ],
+   "fall": {
+    "node": "chvol9_09__fall",
+    "tris": 42945,
+    "glb": "wspruce09_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce09",
+   "object": "chvol9_09",
+   "turn": 2,
+   "metres": 6.606609242996202,
+   "metres_v": 12.71648094892502,
+   "anchor": [
+    0.5,
+    1.0128793059124304
+   ],
+   "sun_metres": 13.244016577005388,
+   "sun_anchor": [
+    0.5,
+    1.0410636428220144
+   ],
+   "height": 15.108,
+   "box": [
+    0.09398,
+    0.01074,
+    0.92481,
+    1.0
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_09__foot",
+    "tris": 900,
+    "glb": "wspruce09_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_09__near",
+    "tris": 122517,
+    "glb": "wspruce09_near.gltf"
+   },
+   "sun_box": [
+    0.2793,
+    0.0,
+    0.68555,
+    1.0
+   ],
+   "fall": {
+    "node": "chvol9_09__fall",
+    "tris": 42945,
+    "glb": "wspruce09_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce09",
+   "object": "chvol9_09",
+   "turn": 3,
+   "metres": 6.606609242996202,
+   "metres_v": 12.71648094892502,
+   "anchor": [
+    0.5,
+    1.0128793059124304
+   ],
+   "sun_metres": 13.244016577005388,
+   "sun_anchor": [
+    0.5,
+    1.0410636428220144
+   ],
+   "height": 15.108,
+   "box": [
+    0.06391,
+    0.0,
+    0.86842,
+    0.97559
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_09__foot",
+    "tris": 900,
+    "glb": "wspruce09_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_09__near",
+    "tris": 122517,
+    "glb": "wspruce09_near.gltf"
+   },
+   "sun_box": [
+    0.29297,
+    0.00977,
+    0.70508,
+    1.0
+   ],
+   "fall": {
+    "node": "chvol9_09__fall",
+    "tris": 42945,
+    "glb": "wspruce09_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce11",
+   "object": "chvol9_11",
+   "turn": 0,
+   "metres": 6.3290459681022915,
+   "metres_v": 12.182223818302155,
+   "anchor": [
+    0.5,
+    1.084562195191388
+   ],
+   "sun_metres": 13.00958167552948,
+   "sun_anchor": [
+    0.5,
+    1.0867312261798916
+   ],
+   "height": 14.983,
+   "box": [
+    0.06391,
+    0.0,
+    0.91917,
+    0.96094
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_11__foot",
+    "tris": 900,
+    "glb": "wspruce11_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_11__near",
+    "tris": 120000,
+    "glb": "wspruce11_near.gltf"
+   },
+   "sun_box": [
+    0.26758,
+    0.08789,
+    0.69336,
+    0.9668
+   ],
+   "fall": {
+    "node": "chvol9_11__fall",
+    "tris": 44538,
+    "glb": "wspruce11_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce11",
+   "object": "chvol9_11",
+   "turn": 1,
+   "metres": 6.3290459681022915,
+   "metres_v": 12.182223818302155,
+   "anchor": [
+    0.5,
+    1.084562195191388
+   ],
+   "sun_metres": 13.00958167552948,
+   "sun_anchor": [
+    0.5,
+    1.0867312261798916
+   ],
+   "height": 14.983,
+   "box": [
+    0.01128,
+    0.08691,
+    0.89098,
+    0.97754
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_11__foot",
+    "tris": 900,
+    "glb": "wspruce11_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_11__near",
+    "tris": 120000,
+    "glb": "wspruce11_near.gltf"
+   },
+   "sun_box": [
+    0.28516,
+    0.04102,
+    0.71094,
+    1.0
+   ],
+   "fall": {
+    "node": "chvol9_11__fall",
+    "tris": 44538,
+    "glb": "wspruce11_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce11",
+   "object": "chvol9_11",
+   "turn": 2,
+   "metres": 6.3290459681022915,
+   "metres_v": 12.182223818302155,
+   "anchor": [
+    0.5,
+    1.084562195191388
+   ],
+   "sun_metres": 13.00958167552948,
+   "sun_anchor": [
+    0.5,
+    1.0867312261798916
+   ],
+   "height": 14.983,
+   "box": [
+    0.08083,
+    0.07129,
+    0.93609,
+    0.99902
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_11__foot",
+    "tris": 900,
+    "glb": "wspruce11_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_11__near",
+    "tris": 120000,
+    "glb": "wspruce11_near.gltf"
+   },
+   "sun_box": [
+    0.30664,
+    0.0,
+    0.73242,
+    0.99023
+   ],
+   "fall": {
+    "node": "chvol9_11__fall",
+    "tris": 44538,
+    "glb": "wspruce11_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce11",
+   "object": "chvol9_11",
+   "turn": 3,
+   "metres": 6.3290459681022915,
+   "metres_v": 12.182223818302155,
+   "anchor": [
+    0.5,
+    1.084562195191388
+   ],
+   "sun_metres": 13.00958167552948,
+   "sun_anchor": [
+    0.5,
+    1.0867312261798916
+   ],
+   "height": 14.983,
+   "box": [
+    0.10714,
+    0.0,
+    0.9906,
+    1.0
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_11__foot",
+    "tris": 900,
+    "glb": "wspruce11_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_11__near",
+    "tris": 120000,
+    "glb": "wspruce11_near.gltf"
+   },
+   "sun_box": [
+    0.28906,
+    0.02344,
+    0.71289,
+    0.96094
+   ],
+   "fall": {
+    "node": "chvol9_11__fall",
+    "tris": 44538,
+    "glb": "wspruce11_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce12",
+   "object": "chvol9_12",
+   "turn": 0,
+   "metres": 6.31888193842955,
+   "metres_v": 12.162659971714021,
+   "anchor": [
+    0.5,
+    1.0848170523590053
+   ],
+   "sun_metres": 12.995188934803009,
+   "sun_anchor": [
+    0.5,
+    1.0868427513371657
+   ],
+   "height": 14.967,
+   "box": [
+    0.06955,
+    0.0,
+    0.91917,
+    0.96094
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_12__foot",
+    "tris": 898,
+    "glb": "wspruce12_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_12__near",
+    "tris": 119997,
+    "glb": "wspruce12_near.gltf"
+   },
+   "sun_box": [
+    0.26758,
+    0.08789,
+    0.69336,
+    0.9668
+   ],
+   "fall": {
+    "node": "chvol9_12__fall",
+    "tris": 45084,
+    "glb": "wspruce12_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce12",
+   "object": "chvol9_12",
+   "turn": 1,
+   "metres": 6.31888193842955,
+   "metres_v": 12.162659971714021,
+   "anchor": [
+    0.5,
+    1.0848170523590053
+   ],
+   "sun_metres": 12.995188934803009,
+   "sun_anchor": [
+    0.5,
+    1.0868427513371657
+   ],
+   "height": 14.967,
+   "box": [
+    0.01128,
+    0.08691,
+    0.8891,
+    0.97852
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_12__foot",
+    "tris": 898,
+    "glb": "wspruce12_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_12__near",
+    "tris": 119997,
+    "glb": "wspruce12_near.gltf"
+   },
+   "sun_box": [
+    0.28906,
+    0.04297,
+    0.70703,
+    1.0
+   ],
+   "fall": {
+    "node": "chvol9_12__fall",
+    "tris": 45084,
+    "glb": "wspruce12_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce12",
+   "object": "chvol9_12",
+   "turn": 2,
+   "metres": 6.31888193842955,
+   "metres_v": 12.162659971714021,
+   "anchor": [
+    0.5,
+    1.0848170523590053
+   ],
+   "sun_metres": 12.995188934803009,
+   "sun_anchor": [
+    0.5,
+    1.0868427513371657
+   ],
+   "height": 14.967,
+   "box": [
+    0.08271,
+    0.07227,
+    0.93045,
+    0.99902
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_12__foot",
+    "tris": 898,
+    "glb": "wspruce12_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_12__near",
+    "tris": 119997,
+    "glb": "wspruce12_near.gltf"
+   },
+   "sun_box": [
+    0.30664,
+    0.0,
+    0.73242,
+    0.98828
+   ],
+   "fall": {
+    "node": "chvol9_12__fall",
+    "tris": 45084,
+    "glb": "wspruce12_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce12",
+   "object": "chvol9_12",
+   "turn": 3,
+   "metres": 6.31888193842955,
+   "metres_v": 12.162659971714021,
+   "anchor": [
+    0.5,
+    1.0848170523590053
+   ],
+   "sun_metres": 12.995188934803009,
+   "sun_anchor": [
+    0.5,
+    1.0868427513371657
+   ],
+   "height": 14.967,
+   "box": [
+    0.1109,
+    0.0,
+    0.98872,
+    1.0
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_12__foot",
+    "tris": 898,
+    "glb": "wspruce12_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_12__near",
+    "tris": 119997,
+    "glb": "wspruce12_near.gltf"
+   },
+   "sun_box": [
+    0.29297,
+    0.02344,
+    0.71289,
+    0.96094
+   ],
+   "fall": {
+    "node": "chvol9_12__fall",
+    "tris": 45084,
+    "glb": "wspruce12_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce14",
+   "object": "chvol9_14",
+   "turn": 0,
+   "metres": 5.775632724044844,
+   "metres_v": 11.117007348537445,
+   "anchor": [
+    0.5,
+    1.1405636059730364
+   ],
+   "sun_metres": 11.91700306415558,
+   "sun_anchor": [
+    0.5,
+    1.1424543279419308
+   ],
+   "height": 14.502,
+   "box": [
+    0.12594,
+    0.0,
+    0.97932,
+    1.0
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_14__foot",
+    "tris": 880,
+    "glb": "wspruce14_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_14__near",
+    "tris": 117010,
+    "glb": "wspruce14_near.gltf"
+   },
+   "sun_box": [
+    0.29297,
+    0.07422,
+    0.63477,
+    1.0
+   ],
+   "fall": {
+    "node": "chvol9_14__fall",
+    "tris": 44208,
+    "glb": "wspruce14_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce14",
+   "object": "chvol9_14",
+   "turn": 1,
+   "metres": 5.775632724044844,
+   "metres_v": 11.117007348537445,
+   "anchor": [
+    0.5,
+    1.1405636059730364
+   ],
+   "sun_metres": 11.91700306415558,
+   "sun_anchor": [
+    0.5,
+    1.1424543279419308
+   ],
+   "height": 14.502,
+   "box": [
+    0.0,
+    0.06738,
+    0.7782,
+    1.0
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_14__foot",
+    "tris": 880,
+    "glb": "wspruce14_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_14__near",
+    "tris": 117010,
+    "glb": "wspruce14_near.gltf"
+   },
+   "sun_box": [
+    0.25977,
+    0.03711,
+    0.70312,
+    1.0
+   ],
+   "fall": {
+    "node": "chvol9_14__fall",
+    "tris": 44208,
+    "glb": "wspruce14_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce14",
+   "object": "chvol9_14",
+   "turn": 2,
+   "metres": 5.775632724044844,
+   "metres_v": 11.117007348537445,
+   "anchor": [
+    0.5,
+    1.1405636059730364
+   ],
+   "sun_metres": 11.91700306415558,
+   "sun_anchor": [
+    0.5,
+    1.1424543279419308
+   ],
+   "height": 14.502,
+   "box": [
+    0.02068,
+    0.05859,
+    0.87406,
+    1.0
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_14__foot",
+    "tris": 880,
+    "glb": "wspruce14_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_14__near",
+    "tris": 117010,
+    "glb": "wspruce14_near.gltf"
+   },
+   "sun_box": [
+    0.36523,
+    0.0,
+    0.70703,
+    1.0
+   ],
+   "fall": {
+    "node": "chvol9_14__fall",
+    "tris": 44208,
+    "glb": "wspruce14_fall.gltf"
+   }
+  },
+  {
+   "bake": "wspruce14",
+   "object": "chvol9_14",
+   "turn": 3,
+   "metres": 5.775632724044844,
+   "metres_v": 11.117007348537445,
+   "anchor": [
+    0.5,
+    1.1405636059730364
+   ],
+   "sun_metres": 11.91700306415558,
+   "sun_anchor": [
+    0.5,
+    1.1424543279419308
+   ],
+   "height": 14.502,
+   "box": [
+    0.2218,
+    0.0,
+    1.0,
+    1.0
+   ],
+   "foot": {
+    "h": 2.4,
+    "r": 0.181,
+    "node": "chvol9_14__foot",
+    "tris": 880,
+    "glb": "wspruce14_3d.glb"
+   },
+   "near": {
+    "node": "chvol9_14__near",
+    "tris": 117010,
+    "glb": "wspruce14_near.gltf"
+   },
+   "sun_box": [
+    0.29492,
+    0.0293,
+    0.74023,
+    1.0
+   ],
+   "fall": {
+    "node": "chvol9_14__fall",
+    "tris": 44208,
+    "glb": "wspruce14_fall.gltf"
+   }
+  }
+ ],
+ "sun_elev": -28.6,
+ "sun_azim": -73.4,
+ "count": 20
+}

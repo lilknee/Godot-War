@@ -1,0 +1,223 @@
+{
+ "px": 1024,
+ "cols": 7,
+ "rows": 4,
+ "layers": [
+  {
+   "name": "parquet",
+   "metres": 3.4,
+   "kind": "floor",
+   "src": "herringbone_parquet",
+   "mean": 0.205,
+   "spread": 0.238
+  },
+  {
+   "name": "strip",
+   "metres": 2.0,
+   "kind": "floor",
+   "src": "old_wooden_floor_01",
+   "mean": 0.205,
+   "spread": 0.221
+  },
+  {
+   "name": "boards",
+   "metres": 2.0,
+   "kind": "floor",
+   "src": "wood_floor_worn",
+   "mean": 0.2,
+   "spread": 0.242
+  },
+  {
+   "name": "laminate",
+   "metres": 1.7,
+   "kind": "floor",
+   "src": "laminate_floor_02",
+   "mean": 0.25,
+   "spread": 0.184
+  },
+  {
+   "name": "lino_print",
+   "metres": 2.0,
+   "kind": "floor",
+   "src": "old_linoleum_flooring_01",
+   "mean": 0.24,
+   "spread": 0.253
+  },
+  {
+   "name": "lino",
+   "metres": 2.4,
+   "kind": "floor",
+   "src": "linoleum_brown, scuffed_cement, worn_plaster_wall, dirty_concrete",
+   "mean": 0.215,
+   "spread": 0.234
+  },
+  {
+   "name": "tile_brown",
+   "metres": 1.7,
+   "kind": "floor",
+   "src": "brown_floor_tiles",
+   "mean": 0.225,
+   "spread": 0.229
+  },
+  {
+   "name": "tile_check",
+   "metres": 3.0,
+   "kind": "floor",
+   "src": "floor_tiles_06",
+   "mean": 0.235,
+   "spread": 0.268
+  },
+  {
+   "name": "mosaic",
+   "metres": 2.0,
+   "kind": "floor",
+   "src": "marble_mosaic_tiles",
+   "mean": 0.23,
+   "spread": 0.297
+  },
+  {
+   "name": "tile_small",
+   "metres": 2.4,
+   "kind": "floor",
+   "src": "square_tiles",
+   "mean": 0.22,
+   "spread": 0.3
+  },
+  {
+   "name": "concrete",
+   "metres": 3.0,
+   "kind": "floor",
+   "src": "dirty_concrete",
+   "mean": 0.225,
+   "spread": 0.276
+  },
+  {
+   "name": "terracotta",
+   "metres": 2.2,
+   "kind": "floor",
+   "src": "patterned_terracotta_tiling",
+   "mean": 0.2,
+   "spread": 0.2
+  },
+  {
+   "name": "tile_check2",
+   "metres": 2.0,
+   "kind": "floor",
+   "src": "checkered_pavement_tiles",
+   "mean": 0.2,
+   "spread": 0.343
+  },
+  {
+   "name": "debris",
+   "metres": 2.0,
+   "kind": "debris",
+   "src": "q:debris_wooden_floor_tlsqbeaaw",
+   "mean": 0.19,
+   "spread": 0.362
+  },
+  {
+   "name": "stripe",
+   "metres": 2.0,
+   "kind": "paper",
+   "src": "decrepit_wallpaper",
+   "mean": 0.7996,
+   "spread": 0.144
+  },
+  {
+   "name": "damask",
+   "metres": 2.0,
+   "kind": "paper",
+   "src": "decrepit_wallpaper",
+   "mean": 0.7966,
+   "spread": 0.186
+  },
+  {
+   "name": "leaves",
+   "metres": 2.0,
+   "kind": "paper",
+   "src": "decrepit_wallpaper",
+   "mean": 0.7997,
+   "spread": 0.128
+  },
+  {
+   "name": "ogee",
+   "metres": 2.0,
+   "kind": "paper",
+   "src": "decrepit_wallpaper",
+   "mean": 0.7998,
+   "spread": 0.134
+  },
+  {
+   "name": "paint",
+   "metres": 2.0,
+   "kind": "paint",
+   "src": "painted_plaster_wall",
+   "mean": 0.6704,
+   "spread": 0.13
+  },
+  {
+   "name": "peel",
+   "metres": 1.8,
+   "kind": "peel",
+   "src": "peeling_painted_wall",
+   "mean": 0.6086,
+   "spread": 0.103
+  },
+  {
+   "name": "flaked",
+   "metres": 2.0,
+   "kind": "peel",
+   "src": "q:flaked_paint_wall_ub5kac3ew",
+   "mean": 0.4647,
+   "spread": 0.227
+  },
+  {
+   "name": "white",
+   "metres": 2.0,
+   "kind": "white",
+   "src": "q:chipped_painted_plaster_uljkcbpew",
+   "mean": 0.5,
+   "spread": 0.154
+  },
+  {
+   "name": "wall_tile",
+   "metres": 1.5,
+   "kind": "tiles",
+   "src": "drawn",
+   "mean": 0.6455,
+   "spread": 0.183
+  },
+  {
+   "name": "plaster",
+   "metres": 1.9,
+   "kind": "plaster",
+   "src": "damaged_plaster",
+   "mean": 0.3,
+   "spread": 0.374
+  },
+  {
+   "name": "burnt",
+   "metres": 2.0,
+   "kind": "burnt",
+   "src": "q:burnt_wall_tmcmadmew",
+   "mean": 0.085,
+   "spread": 1.186
+  },
+  {
+   "name": "panel",
+   "metres": 2.1,
+   "kind": "panel",
+   "src": "wooden_panels",
+   "mean": 0.12,
+   "spread": 0.41
+  },
+  {
+   "name": "data",
+   "metres": 2.4,
+   "kind": "data",
+   "src": "worn_plaster_wall, q:flaked_paint_wall_ub5kac3ew, grey_plaster_02, scuffed_cement, peeling_painted_wall",
+   "mean": 0.5,
+   "spread": 0.0
+  }
+ ]
+}

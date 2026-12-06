@@ -1,0 +1,29 @@
+[remap]
+
+importer="2d_array_texture"
+type="CompressedTexture2DArray"
+uid="uid://b425fllecr4q8"
+path.bptc="res://.godot/imported/kit_albedo_half.png-829953a4eeba9ea6bc670ca0de4608c5.bptc.ctexarray"
+metadata={
+"imported_formats": ["s3tc_bptc"],
+"vram_texture": true
+}
+
+[deps]
+
+source_file="res://Assets/Buildings/Rooms/kit_albedo_half.png"
+dest_files=["res://.godot/imported/kit_albedo_half.png-829953a4eeba9ea6bc670ca0de4608c5.bptc.ctexarray"]
+
+[params]
+
+compress/mode=2
+compress/high_quality=true
+compress/lossy_quality=1.0
+compress/uastc_level=2
+compress/rdo_quality_loss=0
+compress/hdr_compression=0
+compress/channel_pack=0
+mipmaps/generate=true
+mipmaps/limit=-1
+slices/horizontal=72
+slices/vertical=1
